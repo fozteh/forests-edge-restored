@@ -32,10 +32,6 @@ docker compose pull
 docker compose up -d --no-build
 ```
 
-While the project is private, sign in first with `docker login ghcr.io`, using
-your GitHub name and a personal access token that has the `read:packages`
-permission.
-
 ## Play
 
 **In a browser**, on any computer or phone, open port **8080** of the machine
