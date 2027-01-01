@@ -147,8 +147,9 @@ void do_ignite( char_data* ch, char* argument )
   obj_data*    source  = NULL;
   int          found  = FALSE;
   
-  if( ( obj = one_object( ch, argument, "light", &ch->contents,
-    ch->array, &ch->wearing ) ) == NULL )
+  /* what is in hand comes first: only that gives light */
+  if( ( obj = one_object( ch, argument, "light", &ch->wearing,
+    &ch->contents, ch->array ) ) == NULL )
     return;
 
   if( is_burning( obj ) ) {
@@ -207,7 +208,8 @@ void do_ignite( char_data* ch, char* argument )
     send( *ch->array, "%s lights %s with %s.\n\r", ch, obj, source );
   }
     
-  start_burning( obj, TRUE );
+  if( start_burning( obj, TRUE ) && obj->array == &ch->contents )
+    send( ch, "It gives no light in your pack - hold it to see by it.\n\r" );
 }
 
 
@@ -247,7 +249,13 @@ void do_smother( char_data* ch, char* argument )
     return;
   }
   
-  if( ( array = several_things( ch, argument, empty_string,
+  /* something burning in hand comes before the pack */
+  if( ( obj = one_object( ch, argument, empty_string,
+    &ch->wearing ) ) != NULL && is_burning( obj ) ) {
+    array = new thing_array;
+    *array += obj;
+  }
+  else if( ( array = several_things( ch, argument, empty_string,
     &ch->contents ) ) == NULL ) {
       if( ( obj = one_object( ch, argument, empty_string,
         &ch->wearing ) ) == NULL ) {
