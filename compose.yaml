@@ -9,6 +9,8 @@ services:
     restart: unless-stopped
     # The game saves every character when it is stopped; give it time to.
     stop_grace_period: 30s
+    environment:
+      MUD_TRUST_WEB: 1
     ports:
       # Everyone who can reach this machine can connect. To allow only this
       # machine, set MUD_ADDRESS=127.0.0.1 (see .env.example).
@@ -23,6 +25,33 @@ services:
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]
     mem_limit: 512m
+
+  # The page for playing in a browser.
+  web:
+    image: ${MUD_IMAGE:-forests-edge-restored}
+    container_name: forests-edge-web
+    command: ["python3", "/opt/forests-edge/web/server.py"]
+    init: true
+    restart: unless-stopped
+    depends_on: [mud]
+    environment:
+      GAME_HOST: mud
+      # The game's second port is for this page only, and is not published.
+      GAME_PORT: 2324
+      GAME_TELL_ADDRESS: 1
+      # Set to 1 behind a reverse proxy, which then reports who is playing.
+      WEB_BEHIND_PROXY: ${WEB_BEHIND_PROXY:-0}
+      WEB_BIND: 0.0.0.0
+    ports:
+      - "${WEB_ADDRESS:-0.0.0.0}:${WEB_PORT:-8080}:8080"
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8080/healthy', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 128m
 
 volumes:
   data:

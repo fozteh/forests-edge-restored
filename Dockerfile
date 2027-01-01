@@ -22,12 +22,13 @@ RUN make -j"$(nproc)" CC="$(cat /compiler)" DEBUG=
 
 FROM debian:bookworm-slim
 RUN apt-get update \
-  && apt-get install -y --no-install-recommends libstdc++6 \
+  && apt-get install -y --no-install-recommends libstdc++6 python3-aiohttp \
   && rm -rf /var/lib/apt/lists/* \
   && useradd --uid 1000 --create-home mud \
   && mkdir /data && chown mud:mud /data
 COPY --from=build /src/tfe /src/daemon /opt/forests-edge/bin/
 COPY world/ /opt/forests-edge/world/
+COPY web/ /opt/forests-edge/web/
 COPY docker/start-game.sh /opt/forests-edge/start-game.sh
 COPY docker/healthcheck.sh /opt/forests-edge/healthcheck.sh
 COPY docker/immortal.sh /usr/local/bin/immortal
@@ -37,7 +38,6 @@ COPY docker/set-password.sh /usr/local/bin/set-password
 # it is decided by the published port in compose.yaml.
 ENV MUD_BIND=0.0.0.0 MUD_DATA=/data
 USER mud
-VOLUME /data
-EXPOSE 2323
+EXPOSE 2323 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=30s CMD ["/opt/forests-edge/healthcheck.sh"]
 CMD ["/opt/forests-edge/start-game.sh", "/data", "/opt/forests-edge/bin", "/opt/forests-edge/world"]

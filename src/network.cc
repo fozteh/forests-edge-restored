@@ -4,6 +4,7 @@
 #include "ctype.h"
 #include <unistd.h>
 #include <errno.h>
+#include <poll.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <fcntl.h>
@@ -208,6 +209,34 @@ void ident_report( int type, char *token, char *charset, char *userid, link_data
  */
 
 
+/* The web page's server connects to the second port and starts with the line
+   "FROM <address>", so that bans and logs see the player and not the web
+   server.  Only believed when MUD_TRUST_WEB is set, which is safe only while
+   nobody else can reach that port. */
+void read_web_address( int fd, struct in_addr& address )
+{
+  char              line  [ 64 ] = "";
+  struct pollfd     wait  = { fd, POLLIN, 0 };
+  const char*      trust  = getenv( "MUD_TRUST_WEB" );
+  struct in_addr    from;
+
+  if( trust == NULL || strcmp( trust, "1" ) )
+    return;
+
+  for( unsigned int i = 0; i < sizeof( line )-1; i++ ) {
+    if( poll( &wait, 1, 200 ) != 1 || read( fd, &line[i], 1 ) != 1 )
+      return;
+    if( line[i] == '\n' ) {
+      line[i] = '\0';
+      if( !strncmp( line, "FROM ", 5 )
+        && inet_pton( AF_INET, line+5, &from ) == 1 )
+        address = from;
+      return;
+      }
+    }
+}
+
+
 /* This great function takes an open port as input, and accepts a connection
    through that port.  It assigns the net_addr, and sets some basic
    flags on the new link.  It then passes the good stuff to write_host. */
@@ -245,6 +274,9 @@ void open_link( int port )
     bug( "Open_Link: Error returned by getpeername." );
     return;
     }
+
+  if( port == socket_two )
+    read_web_address( fd_conn, net_addr_in.sin_addr );
 
   /* create a new link data, attatching this guy to the new fd */
   link             = new link_data;

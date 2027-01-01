@@ -129,6 +129,7 @@ void nanny_new_name( link_data* link, char* argument )
   modify_pfile( ch );
 
   help_link( link, "Login_password" );
+  send( link, echo_off_str );
   send( link, "Password: " );
 }
 
@@ -172,6 +173,7 @@ void nanny_confirm_password( link_data* link, char* argument )
     return;
     }
 
+  send( link, echo_on_str );
   help_link( link, "Login.Display" );
   send( link, "Display type? [ None Ansi VT52 ]: " );
 

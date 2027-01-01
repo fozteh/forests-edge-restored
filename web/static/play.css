@@ -1,0 +1,117 @@
+:root {
+  color-scheme: dark;
+  --ground: #0e1511;
+  --panel: #16201a;
+  --line: #2b3a31;
+  --text: #cfd8d1;
+  --quiet: #92a297;
+  --leaf: #8cc79a;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ground);
+  color: var(--text);
+  font: 16px/1.4 system-ui, sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .6rem 1rem;
+  border-bottom: 1px solid var(--line);
+}
+h1 { margin: 0; font: 600 1.05rem/1.3 Georgia, "Times New Roman", serif; }
+h1 span { color: var(--leaf); font-weight: 400; }
+#status { margin: 0; color: var(--quiet); font-size: .85rem; white-space: nowrap; }
+
+#bar { display: flex; align-items: center; gap: .75rem; }
+.hide { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+
+main { position: relative; flex: 1; min-height: 0; }
+#output {
+  margin: 0;
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 1rem;
+  /* The game draws with 80 columns; shrink to fit them on a phone. */
+  font: clamp(7.4px, calc((100vw - 2.2rem) / 48.6), 15px)/1.38 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+/* chosen sizes come after the one that fits */
+body[data-size="1"] #output { font-size: 12px; }
+body[data-size="2"] #output { font-size: 15px; }
+body[data-size="3"] #output { font-size: 19px; }
+#output:focus-visible { outline: 2px solid var(--leaf); outline-offset: -2px; }
+.typed { color: var(--leaf); }
+.notice { color: var(--quiet); font-style: italic; }
+.bold { font-weight: 700; }
+
+/* the game's colours, lifted enough to read on the dark ground */
+.c0 { color: #8a948d; } .c1 { color: #e0736a; } .c2 { color: #7cbf78; } .c3 { color: #cfae5c; }
+.c4 { color: #7ea6e6; } .c5 { color: #c78ad0; } .c6 { color: #66bdbd; } .c7 { color: #cfd8d1; }
+.bold.c0 { color: #a3ada6; } .bold.c1 { color: #ff958b; } .bold.c2 { color: #9be095; } .bold.c3 { color: #f2d57e; }
+.bold.c4 { color: #a5c4ff; } .bold.c5 { color: #e6adee; } .bold.c6 { color: #8be0e0; } .bold.c7 { color: #fff; }
+
+#latest {
+  position: absolute;
+  right: 1.25rem;
+  bottom: .75rem;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+  padding: .6rem 1rem calc(.6rem + env(safe-area-inset-bottom));
+}
+#buttons { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-bottom: .6rem; }
+.group { display: flex; flex-wrap: wrap; gap: .35rem; }
+
+button {
+  min-height: 2.4rem;
+  min-width: 2.4rem;
+  padding: 0 .75rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--ground);
+  color: var(--text);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+button:hover { border-color: var(--leaf); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--leaf); outline-offset: 1px; }
+#send, #reconnect { background: var(--leaf); border-color: var(--leaf); color: #0e1511; font-weight: 600; }
+#reconnect { width: 100%; }
+
+form { display: flex; align-items: center; gap: .6rem; }
+label { color: var(--quiet); font-size: .85rem; }
+input {
+  flex: 1;
+  min-width: 0;
+  height: 2.4rem;
+  padding: 0 .7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--ground);
+  color: var(--text);
+  font: 16px var(--mono);
+}
+@media (max-width: 30rem) {
+  header, #output, footer { padding-left: .6rem; padding-right: .6rem; }
+  #output { font-size: clamp(7.4px, calc((100vw - 1.3rem) / 48.6), 15px); }
+  label { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  #buttons { gap: .4rem; }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<title>The Forest's Edge Restored</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/play.css">
+</head>
+<body>
+<header>
+  <h1>The Forest's Edge <span>Restored</span></h1>
+  <div id="bar">
+    <p id="status" role="status">Connecting</p>
+    <button id="size" type="button" title="Change the text size"><span aria-hidden="true">Aa</span><span class="hide">Text size</span></button>
+  </div>
+</header>
+
+<main>
+  <pre id="output" role="log" aria-label="Game text" tabindex="0"></pre>
+  <button id="latest" type="button" hidden>Jump to latest</button>
+</main>
+
+<footer>
+  <div id="buttons" hidden>
+    <div class="group" role="group" aria-label="Walk">
+      <button type="button" data-send="north" title="North">N</button>
+      <button type="button" data-send="east" title="East">E</button>
+      <button type="button" data-send="south" title="South">S</button>
+      <button type="button" data-send="west" title="West">W</button>
+      <button type="button" data-send="up">Up</button>
+      <button type="button" data-send="down">Down</button>
+    </div>
+    <div class="group" role="group" aria-label="Common commands">
+      <button type="button" data-send="look">Look</button>
+      <button type="button" data-send="inventory">Inventory</button>
+      <button type="button" data-send="score">Score</button>
+      <button type="button" data-send="help starting">Help</button>
+    </div>
+  </div>
+  <form id="form" autocomplete="off">
+    <label for="input" id="label">Command</label>
+    <input id="input" type="text" maxlength="300" autocapitalize="none" autocorrect="off"
+      autocomplete="off" spellcheck="false" enterkeyhint="send">
+    <button id="send" type="submit">Send</button>
+  </form>
+  <button id="reconnect" type="button" hidden>Connect again</button>
+</footer>
+<script src="/static/play.js"></script>
+</body>
+</html>
