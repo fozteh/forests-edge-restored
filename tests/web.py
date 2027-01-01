@@ -14,7 +14,7 @@ async def main():
     async with aiohttp.ClientSession() as session:
         async with session.get(URL) as answer:
             assert answer.status == 200 and "Forest's Edge" in await answer.text()
-        for name in ("play.js", "play.css", "icon.svg"):
+        for name in ("play.js", "play.css", "icon.svg", "map.svg"):
             async with session.get(URL + "/static/" + name) as answer:
                 assert answer.status == 200, name
 

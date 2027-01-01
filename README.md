@@ -43,6 +43,7 @@ running Docker. For example: `http://192.168.1.50:8080`
 
 - The buttons walk and run common commands. Everything else is typed.
 - The up arrow brings back earlier commands.
+- **Map** opens an overworld map in a new tab.
 - **Aa** changes the text size. The smallest fits the game's full width on a
   phone.
 
@@ -51,6 +52,8 @@ port **2323**: `telnet 192.168.1.50 2323`
 
 Macs no longer have telnet. With Python 3 on a Mac or Linux, run
 `python3 client/play.py 192.168.1.50` instead.
+
+![Overworld map: Chiiron in the middle, Pennan to the west, Medienne to the east](web/static/map.svg)
 
 On the machine running Docker itself, use `localhost` as the address.
 

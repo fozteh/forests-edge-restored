@@ -91,8 +91,20 @@ button {
   font-size: .9rem;
   cursor: pointer;
 }
+#map {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.4rem;
+  padding: 0 .75rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--text);
+  font-size: .9rem;
+  text-decoration: none;
+}
+#map:hover { border-color: var(--leaf); }
 button:hover { border-color: var(--leaf); }
-button:focus-visible, input:focus-visible { outline: 2px solid var(--leaf); outline-offset: 1px; }
+#map:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--leaf); outline-offset: 1px; }
 #send, #reconnect { background: var(--leaf); border-color: var(--leaf); color: #0e1511; font-weight: 600; }
 #reconnect { width: 100%; }
 
@@ -114,4 +126,5 @@ input {
   #output { font-size: clamp(7.4px, calc((100vw - 1.3rem) / 48.6), 15px); }
   label { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   #buttons { gap: .4rem; }
+  #status { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
 }

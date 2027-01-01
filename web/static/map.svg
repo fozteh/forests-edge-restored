@@ -1,0 +1,517 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1195" role="img" aria-labelledby="t d"><title id="t">Overworld map of The Forest's Edge</title><desc id="d">Chiiron is in the middle. Pennan is west. North of Pennan, the Black Hills lead east to Kha-da and north-west to Brithbarad. Medienne east along the Northern Sea Trail, Denab-Knur north-east, Darkhaven and Vaasa far east, Sos-kul south-east. Voaleth is underground.</desc>
+<rect width="1600" height="1195" fill="#e6e9d9"/>
+<g transform="translate(115 75) scale(.88)">
+<path d="M655 655C700 612 760 640 820 622C880 606 905 640 900 690C896 745 950 770 985 815C1010 850 990 905 930 905H700C650 905 628 860 640 800C648 755 628 700 655 655Z" fill="#b5cfd4" stroke="#8fb0b6" stroke-width="3"/>
+<path d="M730 760q8 -7 16 0t16 0" fill="none" stroke="#8fb0b6" stroke-width="2"/>
+<path d="M850 720q8 -7 16 0t16 0" fill="none" stroke="#8fb0b6" stroke-width="2"/>
+<path d="M800 850q8 -7 16 0t16 0" fill="none" stroke="#8fb0b6" stroke-width="2"/>
+<path d="M920 860q8 -7 16 0t16 0" fill="none" stroke="#8fb0b6" stroke-width="2"/>
+<path d="M690 840q8 -7 16 0t16 0" fill="none" stroke="#8fb0b6" stroke-width="2"/>
+<text x="800" y="790" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="400" font-style="italic" fill="#3f6168" text-anchor="middle" paint-order="stroke" stroke="#b5cfd4" stroke-width="4" stroke-linejoin="round">Sea of Stars</text>
+</g>
+<path d="M594.983 363.463l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M608.983 339.463l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M497.88 367.595l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M511.88 343.595l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M667.845 372.477l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M681.845 348.477l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M549.989 375.575l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M563.989 351.575l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M630.065 388.651l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M644.065 364.651l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M513.54 398.005l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M527.54 374.005l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M689.362 401.888l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M703.362 377.888l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M565.598 403.602l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M579.598 379.602l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M621.443 429.599l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M635.443 405.599l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M672.524 439.041l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M686.524 415.041l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M599.42 449.206l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M613.42 425.206l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M627.806 471.863l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M641.806 447.863l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M508.817 474.688l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M522.817 450.688l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M589.658 476.804l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M603.658 452.804l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M543.817 483.233l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M557.817 459.233l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1253.03 253.715l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1267.03 229.715l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1189.42 254.187l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1203.42 230.187l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1294.83 259.49l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1308.83 235.49l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1218.25 263.154l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1232.25 239.154l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1156.76 266.654l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1170.76 242.654l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1314.12 281.157l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1328.12 257.157l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1252.01 282.325l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1266.01 258.325l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1199.03 287.342l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1213.03 263.342l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1279.88 287.795l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1293.88 263.795l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1123.88 291.315l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1137.88 267.315l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1337.14 307.051l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1351.14 283.051l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1251.39 347.91l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1265.39 323.91l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M1222.04 348.866l14 -24l14 24" fill="#cfcfbd" stroke="#7d7a66" stroke-width="2" stroke-linejoin="round"/><path d="M1236.04 324.866l5 12" stroke="#7d7a66" stroke-width="1.5"/>
+<path d="M406.508 342.802q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M339.338 344.403q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M435.002 347.159q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M468.109 347.632q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M499.472 356.807q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M372.581 357.926q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M312.351 363.397q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M417.245 368.042q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M280.758 370.574q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M333.361 376.78q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M527.718 382.96q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M260.187 384.449q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M502.099 386.578q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M309.839 395.488q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M350.836 403.564q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M270.885 409.294q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M333.14 418.579q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M307.033 419.461q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M435.884 422.779q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M357.219 428.746q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M397.123 432.191q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M285.231 439.347q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M317.823 443.74q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M351.248 451.48q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M435.488 453.337q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M386.95 454.865q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M323.702 594.21q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M388.622 613.044q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M290.957 616.462q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M317.802 618.819q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M348.235 621.913q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M375.816 636.039q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M307.194 647.056q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M335.346 656.008q9 -13 18 0" fill="none" stroke="#9a8f6e" stroke-width="2"/>
+<path d="M234.996 592.905q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M188.842 597.044q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M212.008 598.608q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M163.549 603.237q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M280.847 605.351q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M308.099 607.2q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M135.637 610.887q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M206.338 620.625q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M232.514 622.108q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M184.027 627.369q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M267.034 628.587q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M112.439 628.679q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M303.466 631.568q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M332.002 636.897q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M128.919 642.526q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M156.238 645.195q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M344.91 655.451q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M324.884 657.026q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M127.561 664.886q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M96.3607 672.322q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M146.247 686.367q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M127.901 694.787q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M338.51 697.018q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M103.051 699.256q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M323.238 717.274q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M206.33 722.873q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M226.609 723.016q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M253.386 723.227q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M156.429 727.664q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M131.95 728.141q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M283.886 729.288q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M174.204 744.003q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M208.401 744.059q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M256.027 750.026q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M231.069 121.492q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M191.614 121.655q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M251.278 127.233q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M173.386 130.632q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M152.961 131.563q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M316.01 137.322q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M200.248 140.172q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M274.164 144.604q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M250.007 148.092q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M223.011 148.338q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M119.893 148.618q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M163.684 150.375q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M85.57 150.806q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M293.815 153.766q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M186.2 158.628q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M143.494 158.884q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M73.5068 167.155q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M277.817 168.217q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M334.191 168.263q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M213.325 169.137q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M296.925 174.346q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M108.164 176.025q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M53.8374 189.277q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M333.481 192.004q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M361.829 192.968q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M85.2256 200.703q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M296.988 205.07q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M323.238 209.351q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M69.6063 218.417q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M104.852 218.505q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M321.517 230.052q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M149.253 232.441q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M256.599 237.861q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M117.593 238.205q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M198.578 242.649q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M292.786 244.178q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M220.789 245.274q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M173.963 246.201q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M135.193 252.364q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M240.78 254.708q7 -6 14 0" fill="none" stroke="#c4a768" stroke-width="2"/>
+<path d="M1216.01 464.55l6 13h-12z" fill="#7f9f78"/>
+<path d="M1159.92 465.348l6 13h-12z" fill="#7f9f78"/>
+<path d="M1142.25 466.937l6 13h-12z" fill="#7f9f78"/>
+<path d="M1233.84 467.123l6 13h-12z" fill="#7f9f78"/>
+<path d="M1185.01 468.11l6 13h-12z" fill="#7f9f78"/>
+<path d="M1089.98 493.102l6 13h-12z" fill="#7f9f78"/>
+<path d="M1135.82 537.681l6 13h-12z" fill="#7f9f78"/>
+<path d="M1199.46 542.342l6 13h-12z" fill="#7f9f78"/>
+<path d="M1154.54 542.503l6 13h-12z" fill="#7f9f78"/>
+<path d="M1102.56 542.724l6 13h-12z" fill="#7f9f78"/>
+<path d="M1177.77 542.792l6 13h-12z" fill="#7f9f78"/>
+<path d="M1219.81 549.288l6 13h-12z" fill="#7f9f78"/>
+<path d="M1119.14 552.06l6 13h-12z" fill="#7f9f78"/>
+<path d="M1198.47 563.81l6 13h-12z" fill="#7f9f78"/>
+<path d="M1260.88 564.354l6 13h-12z" fill="#7f9f78"/>
+<path d="M1083.77 565.62l6 13h-12z" fill="#7f9f78"/>
+<path d="M1225.61 566.952l6 13h-12z" fill="#7f9f78"/>
+<path d="M1290 567.593l6 13h-12z" fill="#7f9f78"/>
+<path d="M1139.84 567.74l6 13h-12z" fill="#7f9f78"/>
+<path d="M1162.44 568.966l6 13h-12z" fill="#7f9f78"/>
+<path d="M1105.74 569.021l6 13h-12z" fill="#7f9f78"/>
+<path d="M1180.12 573.954l6 13h-12z" fill="#7f9f78"/>
+<path d="M1121.98 575.865l6 13h-12z" fill="#7f9f78"/>
+<path d="M1247.29 577.485l6 13h-12z" fill="#7f9f78"/>
+<path d="M1211.23 578.206l6 13h-12z" fill="#7f9f78"/>
+<path d="M1281.03 583.684l6 13h-12z" fill="#7f9f78"/>
+<path d="M1264.94 591.601l6 13h-12z" fill="#7f9f78"/>
+<path d="M1372.83 326.981l6 13h-12z" fill="#7f9f78"/>
+<path d="M1418.86 328.027l6 13h-12z" fill="#7f9f78"/>
+<path d="M1355.02 329.718l6 13h-12z" fill="#7f9f78"/>
+<path d="M1393.73 332.462l6 13h-12z" fill="#7f9f78"/>
+<path d="M1458.33 337.98l6 13h-12z" fill="#7f9f78"/>
+<path d="M1475.92 341.188l6 13h-12z" fill="#7f9f78"/>
+<path d="M1437.92 341.51l6 13h-12z" fill="#7f9f78"/>
+<path d="M1310.87 342.881l6 13h-12z" fill="#7f9f78"/>
+<path d="M1365.57 347.59l6 13h-12z" fill="#7f9f78"/>
+<path d="M1383.54 348.17l6 13h-12z" fill="#7f9f78"/>
+<path d="M1331.57 348.288l6 13h-12z" fill="#7f9f78"/>
+<path d="M1292.84 348.323l6 13h-12z" fill="#7f9f78"/>
+<path d="M1414.63 348.397l6 13h-12z" fill="#7f9f78"/>
+<path d="M1489.86 355.99l6 13h-12z" fill="#7f9f78"/>
+<path d="M1469.94 357.854l6 13h-12z" fill="#7f9f78"/>
+<path d="M1283.85 363.983l6 13h-12z" fill="#7f9f78"/>
+<path d="M1315.75 370l6 13h-12z" fill="#7f9f78"/>
+<path d="M1494.69 374.063l6 13h-12z" fill="#7f9f78"/>
+<path d="M1291.93 380.707l6 13h-12z" fill="#7f9f78"/>
+<path d="M1259.13 380.754l6 13h-12z" fill="#7f9f78"/>
+<path d="M1463.63 385.552l6 13h-12z" fill="#7f9f78"/>
+<path d="M1308.18 385.815l6 13h-12z" fill="#7f9f78"/>
+<path d="M1520.59 386.953l6 13h-12z" fill="#7f9f78"/>
+<path d="M1483.89 389.708l6 13h-12z" fill="#7f9f78"/>
+<path d="M1275.76 390.58l6 13h-12z" fill="#7f9f78"/>
+<path d="M1500.86 398.48l6 13h-12z" fill="#7f9f78"/>
+<path d="M1292.1 398.823l6 13h-12z" fill="#7f9f78"/>
+<path d="M1321.49 402.693l6 13h-12z" fill="#7f9f78"/>
+<path d="M1258.77 407.609l6 13h-12z" fill="#7f9f78"/>
+<path d="M1490.66 412.768l6 13h-12z" fill="#7f9f78"/>
+<path d="M1472.95 414.272l6 13h-12z" fill="#7f9f78"/>
+<path d="M1534.37 415.519l6 13h-12z" fill="#7f9f78"/>
+<path d="M1241.63 415.987l6 13h-12z" fill="#7f9f78"/>
+<path d="M1282.16 416.147l6 13h-12z" fill="#7f9f78"/>
+<path d="M1514.49 420.286l6 13h-12z" fill="#7f9f78"/>
+<path d="M1326.33 421.764l6 13h-12z" fill="#7f9f78"/>
+<path d="M1455.59 421.98l6 13h-12z" fill="#7f9f78"/>
+<path d="M1302.57 423.718l6 13h-12z" fill="#7f9f78"/>
+<path d="M1499.6 429.444l6 13h-12z" fill="#7f9f78"/>
+<path d="M1253.1 430.089l6 13h-12z" fill="#7f9f78"/>
+<path d="M1379.47 431.166l6 13h-12z" fill="#7f9f78"/>
+<path d="M1413.97 431.839l6 13h-12z" fill="#7f9f78"/>
+<path d="M1270.28 432.224l6 13h-12z" fill="#7f9f78"/>
+<path d="M1354.1 432.483l6 13h-12z" fill="#7f9f78"/>
+<path d="M1289.86 438.507l6 13h-12z" fill="#7f9f78"/>
+<path d="M1337.48 438.86l6 13h-12z" fill="#7f9f78"/>
+<path d="M1316.04 439.508l6 13h-12z" fill="#7f9f78"/>
+<path d="M1458.25 439.849l6 13h-12z" fill="#7f9f78"/>
+<path d="M1485.81 441.29l6 13h-12z" fill="#7f9f78"/>
+<path d="M1436.48 441.709l6 13h-12z" fill="#7f9f78"/>
+<path d="M1368.74 445.893l6 13h-12z" fill="#7f9f78"/>
+<path d="M1507.96 445.956l6 13h-12z" fill="#7f9f78"/>
+<path d="M1527.38 446l6 13h-12z" fill="#7f9f78"/>
+<path d="M1254.06 448.689l6 13h-12z" fill="#7f9f78"/>
+<path d="M1303.99 452.899l6 13h-12z" fill="#7f9f78"/>
+<path d="M1279.91 454.072l6 13h-12z" fill="#7f9f78"/>
+<path d="M1474.2 455.006l6 13h-12z" fill="#7f9f78"/>
+<path d="M1392.24 455.137l6 13h-12z" fill="#7f9f78"/>
+<path d="M1412.34 456.559l6 13h-12z" fill="#7f9f78"/>
+<path d="M1455.07 459.638l6 13h-12z" fill="#7f9f78"/>
+<path d="M1340.78 464.552l6 13h-12z" fill="#7f9f78"/>
+<path d="M1429.74 466.288l6 13h-12z" fill="#7f9f78"/>
+<path d="M1260.78 466.803l6 13h-12z" fill="#7f9f78"/>
+<path d="M1321.99 468.042l6 13h-12z" fill="#7f9f78"/>
+<path d="M1362.22 468.431l6 13h-12z" fill="#7f9f78"/>
+<path d="M1289.02 468.555l6 13h-12z" fill="#7f9f78"/>
+<path d="M1380.39 469.919l6 13h-12z" fill="#7f9f78"/>
+<path d="M1400.6 470.018l6 13h-12z" fill="#7f9f78"/>
+<path d="M1471.5 473.17l6 13h-12z" fill="#7f9f78"/>
+<path d="M1472.44 490.955l6 13h-12z" fill="#7f9f78"/>
+<path d="M1479.77 510.404l6 13h-12z" fill="#7f9f78"/>
+<path d="M1086.72 623.891l6 13h-12z" fill="#7f9f78"/>
+<path d="M1148.36 629.795l6 13h-12z" fill="#7f9f78"/>
+<path d="M1130.96 630.435l6 13h-12z" fill="#7f9f78"/>
+<path d="M1032.95 633.749l6 13h-12z" fill="#7f9f78"/>
+<path d="M1051.43 634.743l6 13h-12z" fill="#7f9f78"/>
+<path d="M1102.04 637.287l6 13h-12z" fill="#7f9f78"/>
+<path d="M1074.63 641.405l6 13h-12z" fill="#7f9f78"/>
+<path d="M1176.87 643.063l6 13h-12z" fill="#7f9f78"/>
+<path d="M1014.18 643.177l6 13h-12z" fill="#7f9f78"/>
+<path d="M1196.13 646.114l6 13h-12z" fill="#7f9f78"/>
+<path d="M1158.58 648.103l6 13h-12z" fill="#7f9f78"/>
+<path d="M1126.48 650.091l6 13h-12z" fill="#7f9f78"/>
+<path d="M1107.24 658.284l6 13h-12z" fill="#7f9f78"/>
+<path d="M1082.98 658.627l6 13h-12z" fill="#7f9f78"/>
+<path d="M1142.72 659.539l6 13h-12z" fill="#7f9f78"/>
+<path d="M1172.92 659.745l6 13h-12z" fill="#7f9f78"/>
+<path d="M1210.15 660.476l6 13h-12z" fill="#7f9f78"/>
+<path d="M1053.11 660.774l6 13h-12z" fill="#7f9f78"/>
+<path d="M1190.33 662.726l6 13h-12z" fill="#7f9f78"/>
+<path d="M1010.92 662.789l6 13h-12z" fill="#7f9f78"/>
+<path d="M1028.41 666.216l6 13h-12z" fill="#7f9f78"/>
+<path d="M1062.94 675.612l6 13h-12z" fill="#7f9f78"/>
+<path d="M1093.15 677.408l6 13h-12z" fill="#7f9f78"/>
+<path d="M1042.94 682.777l6 13h-12z" fill="#7f9f78"/>
+<path d="M1009.77 685.613l6 13h-12z" fill="#7f9f78"/>
+<path d="M1084.72 694.274l6 13h-12z" fill="#7f9f78"/>
+<path d="M1033.23 701.333l6 13h-12z" fill="#7f9f78"/>
+<path d="M1057.14 701.379l6 13h-12z" fill="#7f9f78"/>
+<path d="M995.237 704.589l6 13h-12z" fill="#7f9f78"/>
+<path d="M1071.92 714.522l6 13h-12z" fill="#7f9f78"/>
+<path d="M1108.32 716.049l6 13h-12z" fill="#7f9f78"/>
+<path d="M1187.16 717.943l6 13h-12z" fill="#7f9f78"/>
+<path d="M1010.87 720.254l6 13h-12z" fill="#7f9f78"/>
+<path d="M1144.65 724.91l6 13h-12z" fill="#7f9f78"/>
+<path d="M1039.84 725.484l6 13h-12z" fill="#7f9f78"/>
+<path d="M1165.24 727.825l6 13h-12z" fill="#7f9f78"/>
+<path d="M1120.41 730.132l6 13h-12z" fill="#7f9f78"/>
+<path d="M1102.81 732.17l6 13h-12z" fill="#7f9f78"/>
+<path d="M1068.18 737.519l6 13h-12z" fill="#7f9f78"/>
+<path d="M1086.41 738.708l6 13h-12z" fill="#7f9f78"/>
+<path d="M829.557 373.585l6 13h-12z" fill="#7f9f78"/>
+<path d="M779.958 373.853l6 13h-12z" fill="#7f9f78"/>
+<path d="M801.223 375.489l6 13h-12z" fill="#7f9f78"/>
+<path d="M848.809 386.351l6 13h-12z" fill="#7f9f78"/>
+<path d="M820.114 388.527l6 13h-12z" fill="#7f9f78"/>
+<path d="M761.574 393.143l6 13h-12z" fill="#7f9f78"/>
+<path d="M803.718 393.957l6 13h-12z" fill="#7f9f78"/>
+<path d="M739.561 394.671l6 13h-12z" fill="#7f9f78"/>
+<path d="M835.426 397.743l6 13h-12z" fill="#7f9f78"/>
+<path d="M867.5 400.199l6 13h-12z" fill="#7f9f78"/>
+<path d="M788.168 402.358l6 13h-12z" fill="#7f9f78"/>
+<path d="M883.919 413.78l6 13h-12z" fill="#7f9f78"/>
+<path d="M744.933 414.771l6 13h-12z" fill="#7f9f78"/>
+<path d="M724.538 416.21l6 13h-12z" fill="#7f9f78"/>
+<path d="M860.902 418.162l6 13h-12z" fill="#7f9f78"/>
+<path d="M882.32 431.404l6 13h-12z" fill="#7f9f78"/>
+<path d="M863.831 437.988l6 13h-12z" fill="#7f9f78"/>
+<path d="M742.353 440.04l6 13h-12z" fill="#7f9f78"/>
+<path d="M723.65 443.215l6 13h-12z" fill="#7f9f78"/>
+<path d="M889.776 448.459l6 13h-12z" fill="#7f9f78"/>
+<path d="M870.579 455.88l6 13h-12z" fill="#7f9f78"/>
+<path d="M730.122 462.02l6 13h-12z" fill="#7f9f78"/>
+<path d="M797.701 469.198l6 13h-12z" fill="#7f9f78"/>
+<path d="M843.75 469.669l6 13h-12z" fill="#7f9f78"/>
+<path d="M861.522 470.985l6 13h-12z" fill="#7f9f78"/>
+<path d="M757.348 471.824l6 13h-12z" fill="#7f9f78"/>
+<path d="M778.946 477.044l6 13h-12z" fill="#7f9f78"/>
+<path d="M813.164 478.346l6 13h-12z" fill="#7f9f78"/>
+<path d="M834.721 485.84l6 13h-12z" fill="#7f9f78"/>
+<path d="M851.863 485.915l6 13h-12z" fill="#7f9f78"/>
+<path d="M795.378 489.035l6 13h-12z" fill="#7f9f78"/>
+<path d="M1551.36 403.973l6 13h-12z" fill="#7f9f78"/>
+<path d="M1525.01 405.879l6 13h-12z" fill="#7f9f78"/>
+<path d="M1568.62 411.786l6 13h-12z" fill="#7f9f78"/>
+<path d="M1508.97 420.588l6 13h-12z" fill="#7f9f78"/>
+<path d="M1529.83 428.12l6 13h-12z" fill="#7f9f78"/>
+<path d="M1547.12 428.781l6 13h-12z" fill="#7f9f78"/>
+<path d="M1571.78 430.59l6 13h-12z" fill="#7f9f78"/>
+<path d="M1492.49 434.674l6 13h-12z" fill="#7f9f78"/>
+<path d="M1509.01 440.231l6 13h-12z" fill="#7f9f78"/>
+<path d="M1560.35 444.095l6 13h-12z" fill="#7f9f78"/>
+<path d="M1535.1 445.226l6 13h-12z" fill="#7f9f78"/>
+<path d="M1492.27 511.133l6 13h-12z" fill="#7f9f78"/>
+<path d="M1527.28 513.175l6 13h-12z" fill="#7f9f78"/>
+<path d="M1574.64 515.128l6 13h-12z" fill="#7f9f78"/>
+<path d="M1545.98 515.21l6 13h-12z" fill="#7f9f78"/>
+<path d="M1504.11 527.166l6 13h-12z" fill="#7f9f78"/>
+<path d="M1560.54 531.359l6 13h-12z" fill="#7f9f78"/>
+<path d="M1529.92 534.358l6 13h-12z" fill="#7f9f78"/>
+<path d="M1233.53 720.875v-9M1237.53 720.875v-12M1241.53 720.875v-8M1229.53 722.875h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1263.23 724.385v-9M1267.23 724.385v-12M1271.23 724.385v-8M1259.23 726.385h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1209.73 734.359v-9M1213.73 734.359v-12M1217.73 734.359v-8M1205.73 736.359h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1296.33 734.635v-9M1300.33 734.635v-12M1304.33 734.635v-8M1292.33 736.635h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1185.74 736.43v-9M1189.74 736.43v-12M1193.74 736.43v-8M1181.74 738.43h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1324.71 740.542v-9M1328.71 740.542v-12M1332.71 740.542v-8M1320.71 742.542h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1154.99 758.401v-9M1158.99 758.401v-12M1162.99 758.401v-8M1150.99 760.401h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1343.39 764.807v-9M1347.39 764.807v-12M1351.39 764.807v-8M1339.39 766.807h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1316.47 765.859v-9M1320.47 765.859v-12M1324.47 765.859v-8M1312.47 767.859h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1175.66 770.557v-9M1179.66 770.557v-12M1183.66 770.557v-8M1171.66 772.557h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1129.52 787.46v-9M1133.52 787.46v-12M1137.52 787.46v-8M1125.52 789.46h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1228.65 789.719v-9M1232.65 789.719v-12M1236.65 789.719v-8M1224.65 791.719h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1204.53 790.345v-9M1208.53 790.345v-12M1212.53 790.345v-8M1200.53 792.345h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1280.25 791.663v-9M1284.25 791.663v-12M1288.25 791.663v-8M1276.25 793.663h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1317.93 794.198v-9M1321.93 794.198v-12M1325.93 794.198v-8M1313.93 796.198h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1342.39 794.788v-9M1346.39 794.788v-12M1350.39 794.788v-8M1338.39 796.788h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1149.88 797.729v-9M1153.88 797.729v-12M1157.88 797.729v-8M1145.88 799.729h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1182.3 804.262v-9M1186.3 804.262v-12M1190.3 804.262v-8M1178.3 806.262h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1252.46 805.013v-9M1256.46 805.013v-12M1260.46 805.013v-8M1248.46 807.013h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1294.77 813.697v-9M1298.77 813.697v-12M1302.77 813.697v-8M1290.77 815.697h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1221.22 817.751v-9M1225.22 817.751v-12M1229.22 817.751v-8M1217.22 819.751h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1165.17 825.152v-9M1169.17 825.152v-12M1173.17 825.152v-8M1161.17 827.152h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1268.69 825.713v-9M1272.69 825.713v-12M1276.69 825.713v-8M1264.69 827.713h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1321.98 825.772v-9M1325.98 825.772v-12M1329.98 825.772v-8M1317.98 827.772h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1201.53 828.574v-9M1205.53 828.574v-12M1209.53 828.574v-8M1197.53 830.574h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M1219.9 841.143v-9M1223.9 841.143v-12M1227.9 841.143v-8M1215.9 843.143h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M491.7 670.269v-9M495.7 670.269v-12M499.7 670.269v-8M487.7 672.269h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M467.979 673.867v-9M471.979 673.867v-12M475.979 673.867v-8M463.979 675.867h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M516.12 679.383v-9M520.12 679.383v-12M524.12 679.383v-8M512.12 681.383h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M539.546 684.915v-9M543.546 684.915v-12M547.546 684.915v-8M535.546 686.915h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M449.536 686.583v-9M453.536 686.583v-12M457.536 686.583v-8M445.536 688.583h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M559.344 698.062v-9M563.344 698.062v-12M567.344 698.062v-8M555.344 700.062h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M472.074 698.304v-9M476.074 698.304v-12M480.074 698.304v-8M468.074 700.304h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M499.372 699.209v-9M503.372 699.209v-12M507.372 699.209v-8M495.372 701.209h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M431.353 699.625v-9M435.353 699.625v-12M439.353 699.625v-8M427.353 701.625h16" stroke="#74907c" stroke-width="1.6" fill="none"/>
+<path d="M585 590C650 585 690 590 740 585C840 575 930 565 1020 545" fill="none" stroke="#8b6b46" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M585 590C520 592 460 585 400 575" fill="none" stroke="#8b6b46" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 395C460 425 500 430 545 405C585 385 600 360 630 347" fill="none" stroke="#8b6b46" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M905 568C925 500 930 430 965 385C1000 340 1005 300 1030 262" fill="none" stroke="#8b6b46" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1020 545C1080 560 1130 545 1180 530C1225 520 1265 511 1300 507" fill="none" stroke="#8b6b46" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1300 507L1345 506" fill="none" stroke="#8b6b46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M1350 505C1385 495 1390 440 1392 414" fill="none" stroke="#8b6b46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M1020 545C1040 610 1070 650 1110 685C1160 730 1210 760 1260 800C1275 815 1285 830 1290 845" fill="none" stroke="#8b6b46" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 575C370 530 350 500 365 470C380 430 400 420 400 395C395 350 350 320 318 285" fill="none" stroke="#8b6b46" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 575C380 700 350 800 365 915" fill="none" stroke="#8b6b46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M318 285C290 250 250 220 215 190" fill="none" stroke="#8b6b46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M400 395C320 380 240 400 180 385" fill="none" stroke="#8b6b46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M1020 545C1000 590 975 620 955 660" fill="none" stroke="#8b6b46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M1290 507C1290 450 1265 400 1250 347" fill="none" stroke="#8b6b46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M1392 410C1440 440 1490 455 1530 465" fill="none" stroke="#8b6b46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M802 417l8 8l-8 8l-8 -8z" fill="#b57a12"/>
+<text x="802" y="452" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Old Forest</text>
+<text x="802" y="469" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 1–25</text>
+<circle cx="520" cy="419" r="6.5" fill="#3f7d46"/>
+<text x="520" y="446" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Mountain Road</text>
+<text x="520" y="463" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 1–7</text>
+<path d="M960 382l8 8l-8 8l-8 -8z" fill="#b57a12"/>
+<text x="976" y="395" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Great North Road</text>
+<text x="976" y="412" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 1–30</text>
+<path d="M1180 522l8 8l-8 8l-8 -8z" fill="#b57a12"/>
+<text x="1180" y="492" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Medienne Forest</text>
+<text x="1180" y="509" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 3–30</text>
+<path d="M955 657l8 8l-8 8l-8 -8z" fill="#b57a12"/>
+<text x="955" y="692" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Castle Lag</text>
+<text x="955" y="709" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 3–20</text>
+<circle cx="1110" cy="690" r="6.5" fill="#3f7d46"/>
+<text x="1126" y="695" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Dark Forest</text>
+<text x="1126" y="712" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 2–8</text>
+<circle cx="1205" cy="757" r="6.5" fill="#3f7d46"/>
+<text x="1221" y="762" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">K'ssk Swamp</text>
+<text x="1221" y="779" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 3–5</text>
+<path d="M1250 327l8.5 14.5h-17z" fill="#a83c2c"/>
+<text x="1250" y="308" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Dragonspire Mountains</text>
+<text x="1250" y="325" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 20–35</text>
+<path d="M1535 460l8 8l-8 8l-8 -8z" fill="#b57a12"/>
+<text x="1535" y="495" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Talonwood</text>
+<text x="1535" y="512" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 8–20</text>
+<path d="M400 387l8 8l-8 8l-8 -8z" fill="#b57a12"/>
+<text x="416" y="392" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Black Hills</text>
+<text x="416" y="409" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 1–25</text>
+<path d="M362 467l8 8l-8 8l-8 -8z" fill="#b57a12"/>
+<text x="348" y="480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="end" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Renegade Gnomes</text>
+<text x="348" y="497" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="end" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 10–20</text>
+<path d="M240 647l8.5 14.5h-17z" fill="#a83c2c"/>
+<text x="240" y="682" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Naraki Desert</text>
+<text x="240" y="699" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 11–80</text>
+<text x="240" y="713" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">the way in is hidden</text>
+<path d="M215 177l8.5 14.5h-17z" fill="#a83c2c"/>
+<text x="215" y="212" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Great Desert Road</text>
+<text x="215" y="229" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 31 and up</text>
+<path d="M180 377l8.5 14.5h-17z" fill="#a83c2c"/>
+<text x="180" y="412" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Orlumber</text>
+<text x="180" y="429" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 1–75</text>
+<circle cx="495" cy="715" r="6.5" fill="#3f7d46"/>
+<text x="495" y="742" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Mist-filled Marsh</text>
+<text x="495" y="759" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 4–6</text>
+<path d="M425 590C460 630 480 670 493 700" fill="none" stroke="#8b6b46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M365 917l8.5 14.5h-17z" fill="#a83c2c"/>
+<text x="365" y="952" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Shadybrook</text>
+<text x="365" y="969" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">levels 8–90</text>
+<text x="333" y="790" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="400" font-style="italic" fill="#56625a" text-anchor="end" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Southern Trade Road</text>
+<text x="770" y="565" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="400" font-style="italic" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Northern Sea Trail</text>
+<g transform="translate(366 327) rotate(38)"><rect x="-10" y="-9" width="20" height="18" fill="#e6e9d9"/><path d="M-12 -8q12 -6 24 0M-12 8q12 6 24 0M-6 -10V10M0 -11V11M6 -10V10" fill="none" stroke="#26302a" stroke-width="2.4"/></g>
+<text x="384" y="321" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Troll bridge</text>
+<text x="384" y="337" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">give the troll a silver coin</text>
+<g transform="translate(1052 607) rotate(58)"><rect x="-10" y="-9" width="20" height="18" fill="#e6e9d9"/><path d="M-12 -8q12 -6 24 0M-12 8q12 6 24 0M-6 -10V10M0 -11V11M6 -10V10" fill="none" stroke="#26302a" stroke-width="2.4"/></g>
+<text x="1072" y="603" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Troll bridge</text>
+<text x="1072" y="619" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">a level 9 troll bars the way</text>
+<rect x="390" y="565" width="20" height="20" rx="3" fill="#26302a" stroke="#26302a" stroke-width="3"/>
+<text x="400" y="555" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Pennan</text>
+<rect x="620" y="335" width="20" height="20" rx="3" fill="#26302a" stroke="#26302a" stroke-width="3"/>
+<text x="630" y="325" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Kha-da</text>
+<rect x="1012" y="535" width="20" height="20" rx="3" fill="#26302a" stroke="#26302a" stroke-width="3"/>
+<text x="1022" y="525" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Medienne</text>
+<rect x="1022" y="245" width="20" height="20" rx="3" fill="#26302a" stroke="#26302a" stroke-width="3"/>
+<text x="1032" y="235" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Denab-Knur</text>
+<text x="1032" y="288" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">dark: bring a torch</text>
+<rect x="1382" y="390" width="20" height="20" rx="3" fill="#e6e9d9" stroke="#26302a" stroke-width="3"/>
+<text x="1392" y="380" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Vaasa</text>
+<text x="1410" y="425" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">in the treetops</text>
+<rect x="1340" y="498" width="20" height="20" rx="3" fill="#e6e9d9" stroke="#26302a" stroke-width="3"/>
+<text x="1350" y="542" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Darkhaven</text>
+<text x="1350" y="561" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" font-style="normal" fill="#a83c2c" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">guards attack neutral characters</text>
+<rect x="1280" y="838" width="20" height="20" rx="3" fill="#26302a" stroke="#26302a" stroke-width="3"/>
+<text x="1290" y="884" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Sos-kul</text>
+<rect x="302" y="272" width="20" height="20" rx="3" fill="#26302a" stroke="#26302a" stroke-width="3"/>
+<text x="330" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Brithbarad</text>
+<circle cx="585" cy="590" r="24" fill="#f6f3df" stroke="#26302a" stroke-width="4"/><rect x="573" y="578" width="24" height="24" rx="3" fill="#26302a"/>
+<text x="585" y="640" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Chiiron</text>
+<text x="585" y="661" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#56625a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">most characters start here</text>
+<rect x="520" y="945" width="385" height="110" rx="10" fill="#4a4f4b"/>
+<rect x="545" y="981" width="20" height="20" rx="3" fill="none" stroke="#f0f0e4" stroke-width="3"/>
+<text x="582" y="985" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" font-style="normal" fill="#f0f0e4" text-anchor="start">Voaleth</text>
+<text x="582" y="1006" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#dadccf" text-anchor="start">underground: take the cart. Orcs, ogres, trolls,</text>
+<text x="582" y="1023" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#dadccf" text-anchor="start">goblins and vyans start here.</text>
+<text x="582" y="1042" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#f2b3a4" text-anchor="start">guards attack good characters</text>
+<g transform="translate(1520 110)"><path d="M0 -48L11 0L0 48L-11 0Z" fill="#9aa59c"/><path d="M-48 0L0 -11L48 0L0 11Z" fill="#9aa59c"/><path d="M0 -48L11 0H-11Z" fill="#26302a"/></g>
+<text x="1520" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" font-style="normal" fill="#26302a" text-anchor="middle" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">N</text>
+<text x="60" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">The Forest's Edge</text>
+<text x="60" y="98" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">An overworld map for new adventurers. Directions are true, distances are not to scale.</text>
+<rect x="1015" y="905" width="545" height="250" rx="12" fill="#f4f4e8" stroke="#26302a" stroke-width="2.5"/>
+<text x="1035" y="937" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">First steps around Chiiron</text>
+<path d="M1270 1043L1270 977" stroke="#8b6b46" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M1270 1043L1395 997" stroke="#8b6b46" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M1270 1043L1425 1043" stroke="#8b6b46" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M1270 1043L1395 1093" stroke="#8b6b46" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M1270 1043L1270 1117" stroke="#8b6b46" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M1270 1043L1175 1077" stroke="#8b6b46" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<circle cx="1270" cy="977" r="6.5" fill="#3f7d46"/>
+<text x="1284" y="978" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">Waterfall</text>
+<text x="1284" y="994" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">levels 1–5</text>
+<circle cx="1395" cy="997" r="6.5" fill="#3f7d46"/>
+<text x="1409" y="998" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">Cemetery</text>
+<text x="1409" y="1014" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">levels 3–10</text>
+<circle cx="1425" cy="1043" r="6.5" fill="#3f7d46"/>
+<text x="1439" y="1044" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">Chiiron Brush</text>
+<text x="1439" y="1060" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">levels 1–3</text>
+<circle cx="1395" cy="1093" r="6.5" fill="#3f7d46"/>
+<text x="1409" y="1094" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">Anthill</text>
+<text x="1409" y="1110" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">levels 4–6</text>
+<circle cx="1270" cy="1117" r="6.5" fill="#3f7d46"/>
+<text x="1256" y="1118" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" font-style="normal" fill="#26302a" text-anchor="end" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">Fields and woods</text>
+<text x="1256" y="1134" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="end" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">levels 1–5</text>
+<circle cx="1175" cy="1077" r="6.5" fill="#3f7d46"/>
+<text x="1161" y="1078" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" font-style="normal" fill="#26302a" text-anchor="end" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">Ruined Mansion</text>
+<text x="1161" y="1094" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="end" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">levels 1–5</text>
+<rect x="1259" y="1032" width="22" height="22" rx="3" fill="#26302a"/>
+<text x="1247" y="1038" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" font-style="normal" fill="#26302a" text-anchor="end" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">Chiiron</text>
+<text x="1247" y="1056" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#56625a" text-anchor="end" paint-order="stroke" stroke="#f4f4e8" stroke-width="4" stroke-linejoin="round">free cart in the square</text>
+<text x="60" y="1010" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Key</text>
+<rect x="60" y="1024" width="16" height="16" rx="3" fill="#26302a"/>
+<text x="88" y="1038" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Town</text>
+<rect x="151" y="1025" width="14" height="14" rx="3" fill="none" stroke="#26302a" stroke-width="3"/>
+<text x="178" y="1038" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Town best reached by the free cart</text>
+<circle cx="68" cy="1060" r="6.5" fill="#3f7d46"/>
+<text x="88" y="1065" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Gentle: most monsters are level 10 or below</text>
+<path d="M68 1077l8 8l-8 8l-8 -8z" fill="#b57a12"/>
+<text x="88" y="1090" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Middling: up to about level 30</text>
+<path d="M68 1102l8.5 14.5h-17z" fill="#a83c2c"/>
+<text x="88" y="1115" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#26302a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Dangerous: many well above 30</text>
+<text x="60" y="1140" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Levels show the usual range. Some far stronger monsters roam in most areas: type "consider" first.</text>
+<text x="60" y="1161" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#56625a" text-anchor="start" paint-order="stroke" stroke="#e6e9d9" stroke-width="4" stroke-linejoin="round">Town gate shut? Inside, type "pull lever". Outside, try "knock gate".</text>
+</svg>
