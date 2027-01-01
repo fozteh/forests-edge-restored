@@ -103,6 +103,10 @@ Copy `.env.example` to `.env`, edit it, then run `docker compose up -d`.
 | `WEB_PORT` | `8080` | The port of the page for playing in a browser |
 | `WEB_ADDRESS` | `0.0.0.0` | The same choice as `MUD_ADDRESS`, for the page |
 | `WEB_BEHIND_PROXY` | `0` | `1` if the page is behind a reverse proxy |
+| `BACKUP_TIME` | `04:00` | When the nightly backup is made |
+| `TZ` | `UTC` | The time zone of that time, such as `Europe/London` |
+| `BACKUP_KEEP` | `14` | How many nightly backups to keep |
+| `BACKUP_FOLDER` | `./backups` | Where they go |
 
 ## Before you open it to the internet
 
@@ -150,6 +154,42 @@ docker compose run --rm mud set-password Name
 docker compose start
 ```
 
+## Backups
+
+Everything is backed up every night at 04:00: characters, mail, notes and the
+world. The files go in the `backups` folder, and the newest 14 are kept. The
+first is made shortly after the game first starts. If the machine is off at
+04:00, the backup is made when it is next on.
+
+The game keeps running meanwhile. It saves players every ten minutes or so, so a
+backup can be missing the last few minutes of someone's play.
+
+```
+docker compose exec backup backup now      # make one right away
+docker compose exec backup backup list     # show them
+```
+
+Backups made with `now` are kept until you delete them.
+
+**To go back to a backup**, stop the game, restore, and start it again:
+
+```
+docker compose stop mud web
+docker compose run --rm restore
+docker compose up -d
+```
+
+That uses the newest one. To choose another, put its name after `restore`.
+Everything since that backup is undone, for every player. What was there before
+is kept as a `before-restore` file, so you can undo a restore the same way.
+
+The backups are on the same machine as the game. Copy the folder somewhere else
+now and then, or point `BACKUP_FOLDER` at another disk. They contain players'
+scrambled passwords and mail, so keep them private.
+
+To move to another machine, install the game there, copy a backup into its
+`backups` folder, and restore it.
+
 ## Look after it
 
 ```
@@ -160,14 +200,6 @@ docker compose up -d            # start it
 
 The game's own `shutdown` command saves and then restarts the server, because
 Docker brings it back.
-
-**Back up** the characters and the world while the game is stopped:
-
-```
-docker compose stop
-docker compose cp mud:/data ./backup
-docker compose start
-```
 
 **Update** to a new version with `git pull`, then
 `docker compose up -d --build` (or, with the ready-made image,
@@ -181,7 +213,8 @@ docker compose run --rm mud sh -c 'rm -rf /data/area /data/tables /data/.area-in
 docker compose up -d
 ```
 
-**Delete everything**, characters included: `docker compose down -v`
+**Delete everything** except the backups, characters included:
+`docker compose down -v`
 
 ## Run it without Docker
 

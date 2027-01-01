@@ -53,5 +53,50 @@ services:
     security_opt: ["no-new-privileges:true"]
     mem_limit: 128m
 
+  # Copies all the data to the backups folder every night.
+  backup:
+    image: ${MUD_IMAGE:-forests-edge-restored}
+    container_name: forests-edge-backup
+    command: ["backup", "run"]
+    init: true
+    restart: unless-stopped
+    environment: &backup-settings
+      BACKUP_TIME: ${BACKUP_TIME:-04:00}
+      BACKUP_KEEP: ${BACKUP_KEEP:-14}
+      TZ: ${TZ:-UTC}
+    volumes:
+      - data:/data:ro
+      - ${BACKUP_FOLDER:-./backups}:/backups
+    healthcheck:
+      test: ["CMD", "backup", "check"]
+      interval: 10m
+      start_period: 2m
+    network_mode: none
+    read_only: true
+    # Root, but only with the right to read the game's files and to write them
+    # to a folder that belongs to someone else.
+    user: root
+    cap_drop: [ALL]
+    cap_add: [DAC_OVERRIDE, CHOWN]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+
+  # Only runs when asked: docker compose run --rm restore
+  restore:
+    image: ${MUD_IMAGE:-forests-edge-restored}
+    profiles: [restore]
+    entrypoint: ["backup", "restore"]
+    init: true
+    environment: *backup-settings
+    volumes:
+      - data:/data
+      - ${BACKUP_FOLDER:-./backups}:/backups
+    read_only: true
+    user: root
+    cap_drop: [ALL]
+    cap_add: [DAC_OVERRIDE, CHOWN, FOWNER]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+
 volumes:
   data:

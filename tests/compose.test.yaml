@@ -3,3 +3,5 @@ services:
     container_name: forests-edge-test
   web:
     container_name: forests-edge-web-test
+  backup:
+    container_name: forests-edge-backup-test

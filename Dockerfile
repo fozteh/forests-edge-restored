@@ -22,16 +22,17 @@ RUN make -j"$(nproc)" CC="$(cat /compiler)" DEBUG=
 
 FROM debian:bookworm-slim
 RUN apt-get update \
-  && apt-get install -y --no-install-recommends libstdc++6 python3-aiohttp \
+  && apt-get install -y --no-install-recommends libstdc++6 python3-aiohttp tzdata \
   && rm -rf /var/lib/apt/lists/* \
   && useradd --uid 1000 --create-home mud \
-  && mkdir /data && chown mud:mud /data
+  && mkdir /data /backups && chown mud:mud /data
 COPY --from=build /src/tfe /src/daemon /opt/forests-edge/bin/
 COPY world/ /opt/forests-edge/world/
 COPY web/ /opt/forests-edge/web/
 COPY docker/start-game.sh /opt/forests-edge/start-game.sh
 COPY docker/healthcheck.sh /opt/forests-edge/healthcheck.sh
 COPY docker/immortal.sh /usr/local/bin/immortal
+COPY docker/backup.py /usr/local/bin/backup
 COPY docker/set-password.sh /usr/local/bin/set-password
 
 # Inside the container the game must accept outside connections. Who can reach

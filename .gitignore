@@ -7,3 +7,5 @@
 /src/build.log
 .DS_Store
 __pycache__/
+/backups/*
+!/backups/.gitkeep
