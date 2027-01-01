@@ -188,7 +188,8 @@ now and then, or point `BACKUP_FOLDER` at another disk. They contain players'
 scrambled passwords and mail, so keep them private.
 
 To move to another machine, install the game there, copy a backup into its
-`backups` folder, and restore it.
+`backups` folder, and restore it by name: the new machine makes a backup of its
+own at first start, which may count as the newest.
 
 ## Look after it
 
