@@ -24,7 +24,7 @@ mage~
 33 1
 78 3
 0 1
-3470 1
+0 1
 magic missile~
 create light~
 detect magic~
@@ -41,7 +41,7 @@ cleric~
 488 1
 0 1
 0 1
-3470 1
+0 1
 armor~
 create light~
 cure light~
@@ -58,7 +58,7 @@ thief~
 3028 1
 0 1
 0 1
-3466 1
+0 1
 sneak~
 climb~
 dodge~
@@ -75,7 +75,7 @@ warrior~
 2000 1
 0 1
 0 1
-3462 1
+0 1
 punch~
 kick~
 dagger~
@@ -92,7 +92,7 @@ paladin~
 2000 1
 0 1
 0 1
-3462 1
+0 1
 punch~
 climb~
 dagger~
@@ -109,7 +109,7 @@ ranger~
 3028 1
 0 1
 0 1
-3462 1
+0 1
 punch~
 dagger~
 searching~
@@ -126,7 +126,7 @@ psionic~
 488 1
 0 1
 0 1
-3470 1
+0 1
 amnesia~
 animate clay~
 dagger~
@@ -143,7 +143,7 @@ monk~
 33 1
 0 1
 0 1
-3468 1
+0 1
 punch~
 kick~
 bandage~
@@ -160,7 +160,7 @@ bard~
 2000 1
 0 1
 0 1
-3462 1
+0 1
 dagger~
 bandage~
 ~

@@ -86,6 +86,7 @@ try (`help <command>` explains each one):
 | `mwhere guard` | Find monsters by name |
 | `mload 866` | Create a monster |
 | `oload 3467` | Create an object (3467 is the travelling cart) |
+| `oload 3462` | Create a King's Sword, far too strong for players. So are 3466 (dagger), 3468 (knuckles), 3470 (staff) and 3451 (Imm Pillow) |
 | `restore Name` | Heal someone |
 | `redit`, `medit`, `oedit` | Edit rooms, monsters and objects |
 | `write` | Save the areas you have changed |
