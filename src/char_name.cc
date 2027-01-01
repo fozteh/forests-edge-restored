@@ -161,10 +161,20 @@ const char* char_data :: Keywords( char_data* ch )
     return tmp;
   }
   
-  char* tmp = static_string( );
+  char*   tmp  = static_string( );
+  bool  known  = ( ch == NULL ? TRUE : includes( known_by, ch ) );
+
   sprintf( tmp, "%s %s", Seen_Name( ch ),
-    seperate( descr->keywords, ch == NULL ? TRUE
-    : includes( known_by, ch ) ) );
+    seperate( descr->keywords, known ) );
+
+  /* every word shown for a mob in a room finds it, also once its name is
+     known and Seen_Name no longer has its description */
+  if( species != NULL )
+    sprintf( tmp+strlen( tmp ), " %s %s %s",
+      seperate( descr->prefix_s, known ),
+      seperate( descr->adj_s, known ),
+      seperate( descr->singular, known ) );
+
   return tmp;
 }
 

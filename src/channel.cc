@@ -1462,6 +1462,7 @@ void do_tell( char_data *ch, char *argument )
     return;
     }
 
+  char* whole = argument;
   argument = one_argument( argument, arg );
 
   if( *arg == '\0' || *argument == '\0' ) {
@@ -1470,6 +1471,19 @@ void do_tell( char_data *ch, char *argument )
     }
 
   in_character = FALSE;
+
+  /* Mobs listen to the command "to", but many of them still ask players to
+     tell them things. */
+  if( one_character( ch, arg, empty_string,
+    (thing_array*) &player_list ) == NULL ) {
+    in_character = TRUE;
+    victim = one_character( ch, arg, empty_string, ch->array );
+    if( victim != NULL && victim->species != NULL ) {
+      do_to( ch, whole );
+      return;
+      }
+    in_character = FALSE;
+    }
 
   if( ( victim = one_character( ch, arg, "tell",
     (thing_array*) &player_list ) ) == NULL )
