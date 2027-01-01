@@ -1,0 +1,28 @@
+name: forests-edge
+
+services:
+  mud:
+    image: ${MUD_IMAGE:-forests-edge-restored}
+    build: .
+    container_name: forests-edge
+    init: true
+    restart: unless-stopped
+    # The game saves every character when it is stopped; give it time to.
+    stop_grace_period: 30s
+    ports:
+      # Everyone who can reach this machine can connect. To allow only this
+      # machine, set MUD_ADDRESS=127.0.0.1 (see .env.example).
+      - "${MUD_ADDRESS:-0.0.0.0}:${MUD_PORT:-2323}:2323"
+    volumes:
+      # Characters, mail, notes and any changes made to the world in game.
+      - data:/data
+    # The game can watch at most 1024 connections.
+    ulimits:
+      nofile: 1024
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+
+volumes:
+  data:

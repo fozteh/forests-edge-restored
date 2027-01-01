@@ -1,0 +1,11 @@
+.git
+.github
+data
+docs
+client
+tests
+*.md
+src/OBJ
+src/tfe
+src/daemon
+src/*.dSYM

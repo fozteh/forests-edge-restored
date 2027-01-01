@@ -1,0 +1,3 @@
+services:
+  mud:
+    container_name: forests-edge-test

@@ -1,0 +1,575 @@
+#AREA
+Blank~
+Noone~
+~
+
+0 0
+3
+#ROOMS
+
+#78500
+Town Square~
+This is the central square of Grodon, it has alot of old building debris
+lying around like there might have once been a building in this very spot.
+There is a fountain here with a wooden bench that wraps its way around the
+fountain.  There is a male dwarf sitting on the bench, he has a long
+flowing white beard with very wrinkled and cracked features.
+~
+idea: "Lar" gem (not yet created) a rare pop inside the fountain - gem
+price 1000cp
+~
+301465603 12 5 0
+D0
+~
+~
+0 -1 78503 10 10 6
+D1
+~
+~
+0 -1 78501 10 10 6
+D2
+~
+~
+0 -1 78504 10 10 6
+D3
+~
+~
+0 -1 78502 10 10 6
+1 17 1509949540 -2 0
+501 17 1509949540 -2 0
+-1
+S
+
+#78501
+East Razule road~
+As you enter this section of East Razule road you see a sign to the north
+that says the heavenly bakers.  To the south a sign says Grodon pet shop
+and to the west is Grodon town square
+~
+~
+301465601 12 9 0
+D0
+~
+~
+0 -1 78508 10 10 6
+D1
+~
+~
+0 -1 78517 10 10 6
+D2
+~
+~
+0 -1 78525 10 10 6
+D3
+~
+~
+0 -1 78500 10 10 6
+-1
+S
+
+#78502
+Grodon Lane~
+Under Construction.
+~
+~
+301465601 12 9 0
+D1
+~
+~
+0 -1 78500 10 10 6
+D2
+~
+~
+0 -1 78512 10 10 6
+D3
+~
+~
+0 -1 78506 10 10 6
+-1
+S
+
+#78503
+North Grodon Road~
+As you enter this section of north Grodon road you see to you east a
+bright sign that says odells bar and to the west you see the Grodon
+savings and loan.  To the north is the north gate and to the south is town
+square
+~
+~
+301465601 12 9 0
+D0
+~
+~
+0 -1 78519 10 10 6
+D1
+~
+~
+0 -1 78527 10 10 6
+D2
+~
+~
+0 -1 78500 10 10 6
+D3
+~
+~
+0 -1 78509 10 10 6
+-1
+S
+
+#78504
+South Grodon Road~
+Under Construction.
+~
+~
+301465601 3 9 0
+D0
+~
+~
+0 -1 78500 10 10 6
+D2
+~
+~
+0 -1 78510 10 10 6
+-1
+S
+
+#78505
+Larkin's Abode~
+As you enter you see a warm fire burning in a hearth made from marble and
+two chairs made of velvet and diamonds sitting in front of the hearth.
+~
+~
+301481989 3 9 0
+D3
+door~
+~
+391 62 8 10 10 6
+1863 17 1509949540 -2 0
+47 17 1509949540 -2 0
+-1
+S
+
+#78506
+Grodon Lane~
+Under Construction.
+~
+~
+301465601 12 9 0
+D0
+~
+~
+0 -1 78507 10 10 6
+D1
+~
+~
+0 -1 78502 10 10 6
+D2
+~
+~
+0 -1 78515 10 10 6
+-1
+S
+
+#78507
+Weapon Shop~
+As you enter the store you hear the sounds of metal being pounded and
+formed.  You notice that the floor is covered in debris as well as dust it
+looks like it hasn't been cleaned in ages.  Right in front of you is
+standing a massive ogre he glares at you with a weird grin on his face, in
+front of his left hand you notice a small sign and a bell.
+~
+~
+301465603 0 9 0
+D2
+~
+~
+0 -1 78506 10 10 6
+2283 9 1509949540 3 0
+281 17 1509949540 -1 0
+-1
+S
+
+#78508
+The Baker's~
+As you enter the store you smell freshly baked cake.  You notice that the
+floors are very clean and are polished hard oak.  Right in front of you
+there is a desk with a little bell on it and a @rsign@n next to the bell, in
+the back of the store behind a set of double swinging doors you hear the
+the baker, whistling to themselves.
+~
+~
+301465603 0 9 0
+D2
+~
+~
+0 -1 78501 10 10 6
+A
+look~
+sign~
+act_tochar( #bsign, ch );
+~
+E
+~
+~
+E
+bsign~
+Ring bell for help
+~
+!
+0 0 0
+-1
+S
+
+#78509
+Grodon Savings and Loan~
+As you enter this establishment you see a lot of desks scattered about the
+place.  There are people of all races behind the desks so that they can
+talk to everyone that may want to do business with them.  In front of each
+desk there is a large sign with large letters.  Right next to the exit of
+the bank are two Grodon gaurds one on each side of the door, also you see
+walking around aimlessly a townsman of the vyan race.
+~
+~
+301467649 0 9 0
+D1
+~
+~
+0 -1 78503 10 10 6
+D5
+~
+~
+0 -1 78514 10 10 6
+-1
+S
+
+#78510
+South Grodon Road~
+Under Construction.
+~
+~
+301465601 3 9 0
+D0
+~
+~
+0 -1 78504 10 10 6
+D2
+~
+~
+0 -1 78511 10 10 6
+-1
+S
+
+#78511
+South Grodon Road~
+Under Construction.
+~
+~
+301465601 3 9 0
+D0
+~
+~
+0 -1 78510 10 10 6
+D2
+~
+~
+0 -1 78513 10 10 6
+-1
+S
+
+#78512
+Grodon Grocery Store~
+As you walk into the large grocery you see a small desk with a thin elvish
+woman humming an elvish tune she must have just thought up.  You see shelves
+upon shelves on every wall.  The shelves are filled with some baked goods,
+and meats.  Their smell wafting through the air giving the store a pleasant
+smell.  There is a townswoman here buy various items she has two children
+running around screaming and playing like wild animals.
+~
+~
+301465603 3 9 0
+D0
+~
+~
+0 -1 78502 10 10 6
+2282 9 1509949540 3 0
+129 17 1509949540 -1 0
+54 17 1509949540 -1 0
+49 17 1509949540 -1 0
+35 17 1509949540 -1 0
+52 17 1509949540 -1 0
+50 17 1509949540 -1 0
+36 17 1509949540 -1 0
+-1
+S
+
+#78513
+South Grodon Road~
+Under Construction.
+~
+~
+301465601 3 9 0
+D0
+~
+~
+0 -1 78511 10 10 6
+-1
+S
+
+#78514
+Grodon Auction House~
+As you enter this large almost empty place you see a large stage to the
+north with a tiny eyed troll standing there waiting to auction the next
+item.  All around you see benches only one bench has a living soul on it
+which is an off duty Grodon guard.
+~
+~
+301727745 0 9 0
+D4
+~
+~
+0 -1 78509 10 10 6
+-1
+S
+
+#78515
+Grodon Armor~
+As you enter the shop you can see in the south corner a medium size desk
+with a small orc standing behind it glancing at you from time to time.
+You can feel the heat from the metal armor being forged.  On the walls you
+see shelves and cases filled with all kinds of different armor, chain mail,
+hard leather, iron, and studded leather.  Some of the metal armor you see
+is still glowing red hot from just being forged.
+~
+~
+301465603 0 9 0
+D0
+~
+~
+0 -1 78506 10 10 6
+2284 9 1509949540 3 0
+32 17 1509949540 -1 0
+-1
+S
+
+#78516
+Grodon Auction House~
+Under Construction.
+~
+~
+301727745 3 9 0
+-1
+S
+
+#78517
+Grodon Lane~
+Under Construction.
+~
+~
+301465601 12 9 0
+D0
+~
+~
+0 -1 78518 10 10 6
+D2
+door~
+~
+391 102 78528 10 10 6
+D3
+~
+~
+0 -1 78501 10 10 6
+-1
+S
+
+#78518
+Grodon Fur Traders~
+As you enter the store you see many different furs hanging from the walls,
+such as otter, rabbit, wolf and many others.  The store is very dry and
+smells like death.There are no windows so the room is dimly lit by a few
+candles smoldering in the corners of the store.  Straight back against the
+south wall is a desk with a large oak door behind it.  Above the desk is a
+red ringed pull cord that has a sign set up bellow it.
+~
+~
+301465603 12 9 0
+D2
+~
+~
+0 -1 78517 10 10 6
+2286 9 1509949540 3 0
+40 17 1509949540 -1 0
+-1
+S
+
+#78519
+North Grodon Road~
+Under Construction.
+~
+north should be the city gate
+~
+301465601 12 9 0
+D0
+city gate~
+~
+131 -1 78520 10 10 6
+D1
+~
+~
+0 -1 78521 10 10 6
+D2
+~
+~
+0 -1 78503 10 10 6
+D3
+city gate~
+city gate~
+0 -1 78522 10 10 6
+-1
+S
+
+#78520
+Outside Grodon~
+Under Construction.
+~
+~
+301465601 12 9 0
+D2
+city gate~
+~
+131 -1 78519 10 10 6
+-1
+S
+
+#78521
+Grodon Guard Tower~
+Under Construction.
+
+Three chairs are here, waiting to be sat on.
+~
+~
+301465601 12 9 0
+D3
+~
+~
+0 -1 78519 10 10 6
+D4
+~
+~
+0 -1 78523 10 10 6
+2281 9 1509949540 3 0
+2281 9 1509949540 3 0
+1707 17 1509949540 -2 0
+1707 17 1509949540 -2 0
+1707 17 1509949540 -2 0
+1353 17 1509949540 -2 0
+2287 9 1509949540 3 0
+-1
+S
+
+#78522
+Grodon Mage Tower~
+Under Construction.
+~
+need grodon mages
+~
+301465601 12 9 0
+D1
+~
+~
+0 -1 78519 10 10 6
+-1
+S
+
+#78523
+Roof of the Guard Tower~
+Under Construction.
+~
+~
+301465601 12 9 0
+D5
+~
+~
+0 -1 78521 10 10 6
+-1
+S
+
+#78524
+Animal holding pen~
+Under Construction.
+~
+~
+301465601 0 9 0
+-1
+S
+
+#78525
+Grodon Lane~
+As you enter the pet shop you smell wet fur and urine, and you see many
+animals of different sizes and shapes.  They are all making different
+sounds, some growling ,chirping, and barking.  Towards the east wall of
+the shop you see a large desk with a big burly ogre leaning over peering
+suspiciously at you and behind him you see cages upon cages stacked high
+in the air with pets waiting to be bought.
+~
+~
+301473795 12 9 0
+D0
+~
+~
+0 -1 78501 10 10 6
+D4
+trapdoor~
+~
+438 -1 78526 10 10 6
+2285 9 1509949540 3 0
+-1
+S
+
+#78526
+Holding Pen~
+Under Construction.
+~
+~
+301465601 12 9 0
+D5
+trapdoor~
+~
+438 -1 78525 10 10 6
+116 9 1509949540 3 0
+114 9 1509949540 3 0
+110 9 1509949540 3 0
+-1
+S
+
+#78527
+Odells Bar~
+As you enter the bar you notice the strong odor of stale smoke and old
+beer.  You notice dirty mugs all over the bar.  Behind the bar is an ogre
+midget who must be the bartender he is so small you almost didnt see him.
+Behind him stands boxes of all shapes and sizes
+~
+~
+301465601 12 9 0
+D3
+~
+~
+0 -1 78503 10 10 6
+2233 17 1509949540 -2 0
+1353 17 1509949540 -2 0
+-1
+S
+
+#78528
+Abandoned shop~
+~
+~
+301465601 12 9 0
+D0
+door~
+~
+391 102 78517 10 10 6
+-1
+S
+
+#0
+

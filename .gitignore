@@ -1,0 +1,9 @@
+/data/
+/.env
+/src/OBJ/
+/src/tfe
+/src/daemon
+/src/*.dSYM/
+/src/build.log
+.DS_Store
+__pycache__/

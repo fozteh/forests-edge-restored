@@ -1,0 +1,8 @@
+# The game's data files end lines with \n\r inside text. Never convert them.
+world/** -text
+*.sh text eol=lf
+*.command text eol=lf
+Dockerfile text eol=lf
+*.cc text eol=lf
+*.h text eol=lf
+Makefile text eol=lf
