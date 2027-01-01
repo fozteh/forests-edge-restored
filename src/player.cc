@@ -519,7 +519,7 @@ void do_delete( char_data* ch, char* argument )
     return;
     }
 
-  if( strcmp( argument, ch->pcdata->pfile->pwd ) ) {
+  if( !check_password( argument, ch->pcdata->pfile->pwd ) ) {
     send( ch,
       "You must type delete <password> to delete you character.\n\r" );
     return;
@@ -680,7 +680,7 @@ void do_password( char_data* ch, char* argument )
   else
     pwd = &ch->pcdata->pfile->pwd;
 
-  if( strcmp( arg, *pwd ) ) {
+  if( !check_password( arg, *pwd ) ) {
     send( "Wrong password.\n\r", ch );
     bug( "Changing Password: Incorrect guess - %s.", ch->descr->name );
     return;
@@ -692,7 +692,7 @@ void do_password( char_data* ch, char* argument )
     }
 
   free_string( *pwd, MEM_PFILE );
-  *pwd = alloc_string( argument, MEM_PFILE );
+  *pwd = alloc_string( hash_password( argument ), MEM_PFILE );
 
   if( is_set( &flags, 0 ) ) {
     send( ch, "Account password changed.\n\r" );

@@ -166,7 +166,11 @@ void interpret( char_data* ch, char* argument )
   }
 
   if( ch->link != NULL && ch->link->snoop_by != NULL ) {
-    send( ch->link->snoop_by, argument );
+    if( !strncasecmp( argument, "pas", 3 ) || !strncasecmp( argument, "del", 3 )
+      || !strncasecmp( argument, "acc", 3 ) )
+      send( ch->link->snoop_by, "(command with a password)" );
+    else
+      send( ch->link->snoop_by, argument );
     send( ch->link->snoop_by, "\n\r" );
   }
 
@@ -328,11 +332,18 @@ void interpret( char_data* ch, char* argument )
       return;
     }
  
+  /* these take a password */
+  char* log_text = arg;
+  if( command_table[cmd].function == do_password
+    || command_table[cmd].function == do_delete
+    || command_table[cmd].function == do_accounts )
+    log_text = "(not recorded)";
+
   if( is_avatar( ch ) )
-    immortal_log( ch, command, arg );
+    immortal_log( ch, command, log_text );
 
   if( ch->pcdata != NULL && is_set( ch->pcdata->pfile->flags, PLR_LOGFILE ) )
-    immortal_log( ch, command, arg );
+    immortal_log( ch, command, log_text );
 
 /*  if( command_table[cmd].reveal ) */
 /*  PUIOK 7/3/2000 - tflags */

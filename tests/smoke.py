@@ -6,12 +6,13 @@ create    makes the character Testerly, rides the cart to Medienne, saves, quits
 return    logs in again and checks the character was kept
 immortal  logs in again and checks the character has immortal commands
 """
+import os
 import re
 import socket
 import sys
 import time
 
-NAME, PASSWORD = "Testerly", "smoke-test-1"
+NAME, PASSWORD = "Testerly", os.environ.get("SMOKE_PASSWORD", "smoke-test-1")
 MODE = sys.argv[1]
 HOST = sys.argv[2] if len(sys.argv) > 2 else "127.0.0.1"
 PORT = int(sys.argv[3]) if len(sys.argv) > 3 else 2323

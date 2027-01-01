@@ -2,7 +2,8 @@ CC      = clang++
 PROF    = 
 DEBUG   = -g
 WARN    = -w
-CFLAGS  = $(DEBUG) -O0 -std=gnu++98 -fsigned-char -fdelayed-template-parsing -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks $(WARN) $(PROF) 
+OPT     = -O0
+CFLAGS  = $(DEBUG) $(OPT) -std=gnu++98 -fsigned-char -fdelayed-template-parsing -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks $(WARN) $(PROF) 
 C_FLAGS = $(CFLAGS) 
 
 O_FILES = $(C_FILES:.cc=.o)
@@ -28,7 +29,7 @@ C_FILES = abil.cc account.cc acid.cc act.cc action.cc affect.cc alias.cc \
           mobile.cc money.cc  \
           monk.cc mount.cc move.cc move2.cc \
           mprog.cc network.cc newbie.cc \
-          note.cc number.cc obj_imm.cc obj_name.cc obj_prop.cc \
+          note.cc number.cc password.cc obj_imm.cc obj_name.cc obj_prop.cc \
           obj_sort.cc object.cc object2.cc object3.cc \
           oprog.cc option.cc output.cc paladin.cc path.cc player.cc \
           pet.cc pos.cc  \
@@ -50,6 +51,9 @@ OBJS    = $(addprefix OBJ/,$(O_FILES))
 HEADERS = $(wildcard *.h)
 
 all: tfe daemon
+
+# hashing a password is slow on purpose; unoptimised it would stall the game
+OBJ/password.o: OPT = -O2
 
 tfe: $(OBJS)
 	$(CC) $(C_FLAGS) -o tfe $(OBJS)

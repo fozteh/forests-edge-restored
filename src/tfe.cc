@@ -67,6 +67,22 @@ int main( int argc, char **argv )
       /* Create killfile to prevent infinite loop (upon corrupted files) */
         
 
+  /* tfe --set-password <character file>, new password on standard input */
+  if( argc == 3 && !strcmp( argv[1], "--set-password" ) ) {
+    char password [ MAX_INPUT_LENGTH ] = "";
+    if( fgets( password, sizeof( password ), stdin ) != NULL )
+      password[ strcspn( password, "\r\n" ) ] = '\0';
+    if( strlen( password ) < 5 || strchr( password, '~' ) != NULL ) {
+      printf( "A password needs at least five characters and no ~.\n" );
+      return 1;
+      }
+    if( !rewrite_password( argv[2], password ) ) {
+      printf( "The character file could not be changed.\n" );
+      return 1;
+      }
+    return 0;
+    }
+
   port[0] = 2323;
   port[1] = 2324;
 

@@ -153,7 +153,7 @@ void nanny_new_password( link_data* link, char* argument )
     }
 
   free_string( ch->pcdata->pfile->pwd, MEM_PLAYER );
-  ch->pcdata->pfile->pwd = alloc_string( argument, MEM_PLAYER );
+  ch->pcdata->pfile->pwd = alloc_string( hash_password( argument ), MEM_PLAYER );
 
   send( link, "Please retype password: " );
   link->connected = CON_CONFIRM_PASSWORD;
@@ -166,7 +166,7 @@ void nanny_confirm_password( link_data* link, char* argument )
 
   send( link, "\n\r" );
 
-  if( strcmp( argument, ch->pcdata->pfile->pwd ) ) {
+  if( !check_password( argument, ch->pcdata->pfile->pwd ) ) {
     send( link, "Passwords don't match.\n\rRetype password: " );
     link->connected = CON_GET_NEW_PASSWORD;
     return;

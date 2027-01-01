@@ -148,6 +148,31 @@ void fix_exits( void )
  */
 
 
+void scramble_passwords( const char* dir )
+{
+  char              path  [ 1024 ];
+  DIR*              dirp;
+  struct dirent*      dp;
+  int              count  = 0;
+
+  if( ( dirp = opendir( dir ) ) == NULL )
+    return;
+
+  while( ( dp = readdir( dirp ) ) != NULL ) {
+    if( dp->d_name[0] == '.' )
+      continue;
+    snprintf( path, sizeof( path ), "%s%s", dir, dp->d_name );
+    if( rewrite_password( path ) )
+      count++;
+    }
+
+  closedir( dirp );
+
+  if( count > 0 )
+    printf( "  -%d passwords scrambled in %s\n\r", count, dir );
+}
+
+
 void load_players( void )
 {
   DIR*            dirp;
@@ -160,6 +185,10 @@ void load_players( void )
 
   echo( "Loading players...\n\r" );
   
+  scramble_passwords( PLAYER_DIR );
+  scramble_passwords( PLAYER_PREV_DIR );
+  scramble_passwords( BACKUP_DIR );
+
   dirp            = opendir( PLAYER_DIR );
   link            = new link_data;
   link->connected = CON_PLAYING;

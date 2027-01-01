@@ -321,7 +321,7 @@ void nanny_acnt_enter( link_data* link, char* argument )
 
 void nanny_acnt_check_pwd( link_data* link, char* argument )
 {
-  if( strcmp( link->account->pwd, argument ) ) {
+  if( !check_password( argument, link->account->pwd ) ) {
     help_link( link, "Acnt_Bad_Pwd" );
     link->connected = CON_PAGE;
     return;
@@ -418,7 +418,7 @@ void nanny_acnt_password( link_data* link, char* argument )
     return;
     }
 
-  link->account->pwd = alloc_string( argument, MEM_ACCOUNT );
+  link->account->pwd = alloc_string( hash_password( argument ), MEM_ACCOUNT );
 
   help_link( link, "Acnt_Email" );
   send( link, "Email: " );
@@ -473,9 +473,8 @@ void nanny_acnt_email( link_data* link, char* argument )
 
   help_link( link, "Acnt_Check" );
  
-  send( link,
-    "   Account: %s\n\r  Password: %s\n\r     Email: %s\n\r\n\r", 
-    account->name, account->pwd, account->new_email );
+  send( link, "   Account: %s\n\r", account->name );
+  send( link, "     Email: %s\n\r\n\r", account->new_email );
   send( link, "Is the correct? " );
 
   return;
@@ -564,7 +563,6 @@ void nanny_acnt_request( link_data* link, char* argument )
   fprintf( fp, "information be emailed to this address.\n\n" );
   
   fprintf( fp, "       Account Name: %s\n", account->name );
-  fprintf( fp, "   Account Password: %s\n", account->pwd );
 
   if( account->confirm != empty_string )
     fprintf( fp, "  Confirmation Code: %s\n", account->confirm );
@@ -574,12 +572,12 @@ void nanny_acnt_request( link_data* link, char* argument )
   for( int i = 0; i < max_pfile; i++ ) 
     if( pfile_list[i]->account == account ) {
       if( !found ) {
-        fprintf( fp, "%-20s%-15s%s\n", "Player", "Password", "Last Login" );
-        fprintf( fp, "%-20s%-15s%s\n", "------", "--------", "----------" );
+        fprintf( fp, "%-20s%s\n", "Player", "Last Login" );
+        fprintf( fp, "%-20s%s\n", "------", "----------" );
         found = TRUE;
         }
-      fprintf( fp, "%-20s%-15s%s\n", pfile_list[i]->name,
-        pfile_list[i]->pwd, pfile_list[i]->last_host );
+      fprintf( fp, "%-20s%s\n", pfile_list[i]->name,
+        pfile_list[i]->last_host );
       }
 
   if( !found ) 
@@ -665,6 +663,7 @@ void load_accounts( )
 {
   account_data*   account;
   FILE*                fp;
+  bool          converted  = FALSE;
 
   echo( "Loading accounts...\n\r" );
 
@@ -692,10 +691,21 @@ void load_accounts( )
     account->balance     = fread_number( fp );
     account->banned     = fread_number( fp );
 
+    if( *account->pwd != '\0' && !is_hashed( account->pwd ) ) {
+      char* plain  = account->pwd;
+      account->pwd = alloc_string( hash_password( plain ), MEM_ACCOUNT );
+      free_string( plain, MEM_ACCOUNT );
+      converted = TRUE;
+      }
+
     account_list[i] = account;
     }
 
   fclose( fp );
+
+  if( converted )
+    save_accounts( );
+
   echo( "  -%d accounts loaded\n\r", max_account );
 
 }
@@ -788,7 +798,7 @@ void do_accounts( char_data* ch, char* argument )
       return;
       }
 
-    if( strcmp( argument, account->pwd ) ) {
+    if( !check_password( argument, account->pwd ) ) {
       send( ch, "Invalid password.\n\r" );
       return;
       }
@@ -894,19 +904,9 @@ void do_accounts( char_data* ch, char* argument )
     }
 
   if( is_set( &flags, 2 ) ) {
-    if( *argument == '\0' ) {
-      send( ch,
-        "For which character to you wish to run a password match?\n\r" );
-      return;
-      }
-    if( ( pfile = find_pfile( argument, ch ) ) == NULL ) 
-      return;
-    for( i = 0; i < max_pfile; i++ ) 
-      if( !strcasecmp( pfile_list[i]->pwd, pfile->pwd )
-        && imm->See_Account( pfile_list[i] ) ) 
-        display_pfile( ch, pfile_list[i], first );
+    send( ch, "Passwords are stored scrambled and can't be compared.\n\r" );
     return;
-    }          
+    }
 
   if( *argument == '\0' ) {
     send( ch,
@@ -936,7 +936,6 @@ void do_accounts( char_data* ch, char* argument )
   page( ch, "New Email: %s\n\r", account->new_email );
   if( is_god( ch ) ) {
      page( ch, "Conf Code: %s\n\r", account->confirm );
-     page( ch, " Password: %s\n\r", account->pwd );
     }
 
   if( account->banned != -1 ) 

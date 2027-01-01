@@ -112,7 +112,6 @@
 s : searches for accounts by site
 d : searches for accounts which have donated
 p : searches based on player name only
-P : displays all characters with same password as entered character.
 
 @C@bDESCRIPTION@n
 
@@ -151,8 +150,7 @@
 0 0 3 Acnt_Bad_Pwd~
 .
 Account password does not match entered text.  If you have forgotten your
-password choose option 1 of the main menu and then option 4 to request
-the account password is emailed to you.
+password, ask whoever runs this server.
 
 [ Press return for main menu ]
 ~
@@ -19551,8 +19549,8 @@
 0 0 3 Wrong_Password~
 .-- Wrong Password --
 
-If you have forgotten your password choose option 1 and then option 4
-from the main menu to have your passwords emailed to you.
+If you have forgotten your password, ask whoever runs this server to give
+you a new one.
 
 ~
 

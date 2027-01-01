@@ -16,4 +16,11 @@ python3 tests/smoke.py immortal 127.0.0.1 "$MUD_PORT"
 dc restart
 python3 tests/smoke.py immortal 127.0.0.1 "$MUD_PORT"
 dc exec -T mud /opt/forests-edge/healthcheck.sh
+
+# no password may be readable anywhere in the data
+if dc exec -T mud grep -rq smoke-test-1 /data; then echo "FAILED: readable password"; exit 1; fi
+dc stop
+echo smoke-test-2 | dc run --rm -T mud set-password testerly
+dc start
+SMOKE_PASSWORD=smoke-test-2 python3 tests/smoke.py immortal 127.0.0.1 "$MUD_PORT"
 echo "The Docker install works."

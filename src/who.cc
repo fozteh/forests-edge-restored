@@ -450,15 +450,11 @@ void do_finger( char_data* ch, char* argument )
   send( ch, "   Last Login: %s\n\r", ltime( pfile->last_on ) );
   send( ch, "      Created: %s\n\r", ltime( pfile->created ) );
 
-  if( ch->pcdata->pfile->trust == LEVEL_ENTITY ) 
-    send( ch, "     Password: %s\n\r", pfile->pwd );
   
   /* Account */
   if( has_permission( ch, PERM_SITE_NAMES ) || ch->pcdata->pfile == pfile )
     if( pfile->account != NULL ) {
       send( ch, "      Account: %s\n\r", pfile->account->name );
-      if( is_admin( ch ) )
-        send( ch, "Acnt Password: %s\n\r", pfile->account->pwd );
       }
     else {
       send( ch, "      Account: %s\n\r", "none" );

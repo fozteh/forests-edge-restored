@@ -190,6 +190,7 @@ typedef class Array<Visible_Data*>  visible_array;
 #include "pet.h"
 #include "help.h"
 
+#include "password.h"
 #include "account.h"
 #include "auction.h"
 #include "cards.h"

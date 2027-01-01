@@ -495,13 +495,11 @@ void make_immortal( link_data* link )
  */
 
 
+void password_accepted( link_data* );
+
+
 void nanny_old_password( link_data* link, char* argument )
 {
-  char              buf  [ TWO_LINES ];
-  char             buf2  [ ONE_LINE ];
-  player_data*       ch  = link->player;
-  player_data*   ch_old;
-  link_data*   link_old;
   FILE* fp;
 
   send( link, "\n\r" );
@@ -509,7 +507,7 @@ void nanny_old_password( link_data* link, char* argument )
   if( link->connected == CON_PASSWORD_ECHO )
     send( link, echo_on_str ); 
 
-  if( strcmp( argument, link->pfile->pwd ) ) {
+  if( !check_password( argument, link->pfile->pwd ) ) {
     if( *argument != '\0' && link->pfile->guesses++ > 25 ) {
       bug( "Attempting to crack password for %s?", link->pfile->name );
       bug( "--     Site: %s", link->host );
@@ -533,6 +531,20 @@ void nanny_old_password( link_data* link, char* argument )
     close_socket( link, TRUE );
     return;
     }
+
+  password_accepted( link );
+}
+
+
+/* The caller has checked the password, now or before an earlier question. */
+void password_accepted( link_data* link )
+{
+  char              buf  [ TWO_LINES ];
+  char             buf2  [ ONE_LINE ];
+  player_data*       ch  = link->player;
+  player_data*   ch_old;
+  link_data*   link_old;
+  FILE* fp;
 
   /* IDENT -- PUIOK 9/1/2000 */
   id_check_request( link );
@@ -690,7 +702,7 @@ void nanny_disc_old( link_data* link, char* argument )
 
   if( link_prev == NULL ) {
     link->connected = CON_PASSWORD_NOECHO;
-    nanny( link, link->pfile->pwd );
+    password_accepted( link );
     return;
     }
 

@@ -102,10 +102,9 @@ Copy `.env.example` to `.env`, edit it, then run `docker compose up -d`.
 
 The game was written around 2000, and it shows:
 
-- **Nothing is encrypted.** Telnet sends everything, passwords included, as
-  plain text.
-- **Passwords are stored as plain text** in the data volume. The server owner
-  can read them. Tell your players to choose one they use nowhere else.
+- **The connection is not encrypted.** Telnet sends everything as plain text,
+  passwords included, so someone on the same network could read one as it is
+  typed. Tell your players to choose a password they use nowhere else.
 - **The code is old C++.** Many crashes have been fixed, but assume more remain.
   The container runs without root, with a read-only system and no extra
   privileges, to limit what a bug can do.
@@ -113,6 +112,21 @@ The game was written around 2000, and it shows:
 For friends, a private network such as [Tailscale](https://tailscale.com) or
 WireGuard avoids all of this. Otherwise, forward port 2323 on your router to
 the Docker machine.
+
+## Passwords
+
+Passwords are stored as salted one-way hashes (PBKDF2-HMAC-SHA256). Nobody can
+look one up, including you. Any plain text passwords from an older version or
+an original 2002 character file are converted when the game starts. Backups
+made before that still contain them, so delete those.
+
+To give a player who forgot theirs a new one, stop the game first:
+
+```
+docker compose stop
+docker compose run --rm mud set-password Name
+docker compose start
+```
 
 ## Look after it
 
@@ -168,6 +182,8 @@ let others in. To make an immortal: `MUD_DATA="$PWD/data" docker/immortal.sh You
 - A free travelling cart was added to the ten town centres.
 - Stopping the server saves every character.
 - Players' records, mail and notes from the original servers are not included.
+- Passwords are stored as one-way hashes, and are no longer shown to immortals
+  or written to the logs.
 - The game no longer sends email, looks up callers' user names, or deletes
   inactive characters.
 
