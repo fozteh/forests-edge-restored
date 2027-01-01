@@ -2,7 +2,7 @@ name: forests-edge
 
 services:
   mud:
-    image: ${MUD_IMAGE:-forests-edge-restored}
+    image: forests-edge-restored
     build: .
     container_name: forests-edge
     init: true
@@ -28,7 +28,7 @@ services:
 
   # The page for playing in a browser.
   web:
-    image: ${MUD_IMAGE:-forests-edge-restored}
+    image: forests-edge-restored
     container_name: forests-edge-web
     command: ["python3", "/opt/forests-edge/web/server.py"]
     init: true
@@ -55,7 +55,7 @@ services:
 
   # Copies all the data to the backups folder every night.
   backup:
-    image: ${MUD_IMAGE:-forests-edge-restored}
+    image: forests-edge-restored
     container_name: forests-edge-backup
     command: ["backup", "run"]
     init: true
@@ -83,7 +83,7 @@ services:
 
   # Only runs when asked: docker compose run --rm restore
   restore:
-    image: ${MUD_IMAGE:-forests-edge-restored}
+    image: forests-edge-restored
     profiles: [restore]
     entrypoint: ["backup", "restore"]
     init: true

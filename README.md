@@ -21,17 +21,6 @@ The first build usually takes a minute or two. It works on Intel/AMD and ARM
 machines. The game then starts by itself whenever
 Docker starts.
 
-### Use the ready-made image
-
-GitHub builds an image for Intel/AMD and ARM machines after each change. To
-download it instead of building your own, run these in the same folder:
-
-```
-echo "MUD_IMAGE=ghcr.io/fozteh/forests-edge-restored:latest" >> .env
-docker compose pull
-docker compose up -d --no-build
-```
-
 ## Play
 
 **In a browser**, on any computer or phone, open port **8080** of the machine
@@ -103,7 +92,6 @@ Copy `.env.example` to `.env`, edit it, then run `docker compose up -d`.
 | Setting | Default | Meaning |
 | --- | --- | --- |
 | `MUD_PORT` | `2323` | The port players connect to |
-| `MUD_IMAGE` | `forests-edge-restored` | The image to run; the default is the one you build |
 | `MUD_ADDRESS` | `0.0.0.0` | `0.0.0.0` lets other machines connect, `127.0.0.1` allows only this one |
 | `WEB_PORT` | `8080` | The port of the page for playing in a browser |
 | `WEB_ADDRESS` | `0.0.0.0` | The same choice as `MUD_ADDRESS`, for the page |
@@ -208,8 +196,7 @@ The game's own `shutdown` command saves and then restarts the server, because
 Docker brings it back.
 
 **Update** to a new version with `git pull`, then
-`docker compose up -d --build` (or, with the ready-made image,
-`docker compose pull` and `docker compose up -d --no-build`). Characters are kept. So is your copy of the
+`docker compose up -d --build`. Characters are kept. So is your copy of the
 world, because immortals may have changed it, which means new world files are
 not installed over it. To replace the world and keep the characters:
 
