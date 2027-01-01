@@ -149,6 +149,7 @@ void death( char_data* victim, char_data* ch, char* dt )
 
   corpse = make_corpse( victim, where );
   loot_corpse( corpse, ch, victim );
+  auto_skin( ch, corpse, victim->species );
 
   if( !victim->Is_Valid( ) )
     return;

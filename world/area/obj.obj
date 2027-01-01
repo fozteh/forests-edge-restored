@@ -110455,6 +110455,57 @@ This finely woven, black, garmet is long and would cover most of your
 P
 -1
 
+#3472
+King's Leash~
+King's Leashes~
+~
+~
+lies coiled here, faintly glowing.~
+lie coiled here, faintly glowing.~
+~
+~
+Raz~
+Raz~
+0 3472 65 0 1 0
+0 0 4 0 0 0 4
+0 0 0 0
+50 0 201 -1 1 1000 0 0
+-1
+0 0 55 0 -1
+E
+either~
+A supple leash of royal purple leather, its clasp worked with a golden
+crown.  No beast that can be tamed will resist it, though it serves only
+the immortals.
+Type @Cleash <beast>@n to make one your pet.
+~
+P
+4 -1 -1 0
+leash~
+~
+if( !is_immortal( ch ) ) {
+  act_tochar( #limp, ch );
+  end;
+  }
+if( tame( ch, get_victim( ch, arg, #which ) ) )
+  act_notchar( #room, ch );
+~
+E
+limp~
+The leash hangs limp in your hands.  It does not answer to mortals.
+~
+E
+which~
+Which beast do you want to leash?
+~
+E
+room~
+$n holds out a glowing leash, and a beast bows its head to $m.
+~
+!
+-1
+
+
 #3473
 beanie cap~
 beanie caps~

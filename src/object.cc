@@ -583,16 +583,17 @@ void drop_contents( obj_data* obj )
     || ( room = Room( obj->array->where ) ) == NULL )
     return;
 
-  for( i = 0; i < obj->contents; i++ ) {
+  /* backwards, since each item dropped leaves the list */
+  for( i = obj->contents-1; i >= 0; i-- ) {
     if( ( content = object( obj->contents[i] ) ) == NULL )
       continue;
     if( content->timer == -2 )
       continue;
     
     content = (obj_data*) content->From( content->number );
-    obj->owner = NULL;
+    content->owner = NULL;
     content->To( room );
-    consolidate( obj );
+    consolidate( content );
   }
 
   return;

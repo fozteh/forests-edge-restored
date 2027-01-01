@@ -77,8 +77,12 @@ the game, so you promote one of your own.
 3. Log in again. You are now an Entity, the highest rank, with every
    permission.
 
-Only someone with access to the Docker machine can do this. Some commands to
-try (`help <command>` explains each one):
+Only someone with access to the Docker machine can do this. The same
+goes for leaving an item in a character's inventory, which arrives at the next
+login:
+`docker compose exec mud give-item Yourname 3472`.
+
+Some commands to try (`help <command>` explains each one):
 
 | Command | What it does |
 | --- | --- |
@@ -87,6 +91,7 @@ try (`help <command>` explains each one):
 | `mload 866` | Create a monster |
 | `oload 3467` | Create an object (3467 is the travelling cart) |
 | `oload 3462` | Create a King's Sword, far too strong for players. So are 3466 (dagger), 3468 (knuckles), 3470 (staff) and 3451 (Imm Pillow) |
+| `oload 3472` | Create a King's Leash. `leash <beast>` then tames any beast that can be tamed |
 | `restore Name` | Heal someone |
 | `redit`, `medit`, `oedit` | Edit rooms, monsters and objects |
 | `write` | Save the areas you have changed |

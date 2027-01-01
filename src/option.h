@@ -79,9 +79,9 @@
 #define PLR_PORTAL                 32
 #define PLR_ATALK                  33
 #define PLR_NO_CHAN_EMOTES         34
-#define MAX_PLR_OPTION             35
+#define PLR_AUTO_SKIN              35
+#define MAX_PLR_OPTION             36
 
-#define PLR_UNUSED5                35
 #define PLR_NO_EMOTE               36
 #define PLR_NO_SHOUT               37
 #define PLR_NO_TELL                38 

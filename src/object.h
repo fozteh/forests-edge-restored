@@ -500,6 +500,7 @@ extern const char* Obj_the_Name( obj_data* );
 
 
 void        drop_contents      ( obj_data* );
+void        auto_skin          ( char_data*, obj_data*, species_data* );
 void        replace_obj        ( obj_data*, obj_data* );
 
 /*

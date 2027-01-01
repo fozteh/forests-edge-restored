@@ -427,6 +427,9 @@ void nanny_intro( link_data* link, char* argument )
 #define IMMORTAL_FILE "immortals"
 
 
+void save_waiting( link_data* );
+
+
 bool take_immortal_request( const char* name )
 {
   char     word  [ ONE_LINE ];
@@ -456,10 +459,65 @@ bool take_immortal_request( const char* name )
 }
 
 
+/* In the same way files/gifts holds lines of a name and an object number,
+   written by the "give-item" command.  Each is handed over once. */
+
+
+#define GIFT_FILE "gifts"
+
+
+void receive_gifts( link_data* link )
+{
+  char              name  [ ONE_LINE ];
+  char              rest  [ MAX_STRING_LENGTH ] = "";
+  char_data*          ch  = link->player;
+  obj_clss_data*    clss;
+  obj_data*          obj;
+  int               vnum;
+  bool             found  = FALSE;
+  FILE*               fp;
+
+  if( ( fp = fopen( FILE_DIR GIFT_FILE, "r" ) ) == NULL )
+    return;
+
+  while( fscanf( fp, "%79s %d", name, &vnum ) == 2 ) {
+    if( strcasecmp( name, link->pfile->name ) ) {
+      if( strlen( rest )+strlen( name )+15 < sizeof( rest ) )
+        sprintf( rest+strlen( rest ), "%s %d\n", name, vnum );
+      continue;
+      }
+    found = TRUE;
+    if( ( clss = get_obj_index( vnum ) ) == NULL
+      || ( obj = create( clss ) ) == NULL )
+      continue;
+    set_owner( obj, ch, NULL );
+    obj->To( ch );
+    consolidate( obj );
+    }
+  fclose( fp );
+
+  if( found && ( fp = open_file( FILE_DIR, GIFT_FILE, "w" ) ) != NULL ) {
+    fputs( rest, fp );
+    fclose( fp );
+    save_waiting( link );
+    }
+}
+
+
+/* Only characters who are playing are saved. */
+void save_waiting( link_data* link )
+{
+  int connected = link->connected;
+
+  link->connected = CON_PLAYING;
+  write( link->player );
+  link->connected = connected;
+}
+
+
 void make_immortal( link_data* link )
 {
   wizard_data*   imm  = wizard( link->player );
-  int      connected  = link->connected;
 
   if( imm == NULL )
     return;
@@ -481,10 +539,7 @@ void make_immortal( link_data* link )
 
   modify_pfile( imm );
 
-  /* only characters who are playing are saved */
-  link->connected = CON_PLAYING;
-  write( imm );
-  link->connected = connected;
+  save_waiting( link );
 
   echo( "%s is now an immortal.\n\r", imm->descr->name );
 }
@@ -625,6 +680,8 @@ void password_accepted( link_data* link )
 
   if( promote )
     make_immortal( link );
+
+  receive_gifts( link );
 
   ch = link->player;
 

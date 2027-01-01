@@ -11,14 +11,97 @@
  */
 
 
+void skin_corpse( char_data* ch, obj_data* corpse, species_data* species,
+  bool automatic )
+{
+  mprog_data*    mprog;
+  thing_array*    list;
+  char_data*       rch;
+
+  for( mprog = species->mprog; mprog != NULL; mprog = mprog->next )
+    if( mprog->trigger == MPROG_TRIGGER_SKIN ) {
+      var_obj  = corpse;
+      var_ch   = ch;    
+      var_room = ch->in_room;
+      execute( mprog ); 
+      return;
+      }
+
+  list = get_skin_list( species );
+
+  if( list == (thing_array*) -1 ) {
+    if( !automatic )
+      send( ch, "You cannot skin %s.\n\r", corpse );
+    return;
+    }
+
+  if( list == NULL ) {
+    fsend( ch, "You skin %s, but it is too mangled to be of any use.",
+      corpse );
+    fsend( *ch->array,
+      "%s skins %s but is unable to extract anything of value.",
+      ch, corpse );
+    }
+  else {
+    fsend( ch, "You skin %s producing %s.\n\r", corpse, list );
+    for( int i = 0; i < *ch->array; i++ )  
+      if( ( rch = character( ch->array->list[i] ) ) != NULL
+         && rch != ch && ch->Seen( rch ) )
+         fsend( rch, "%s skins %s producing %s.\n\r", ch, corpse, list );
+    for( int i = 0; i < *list; i++ ) {
+      set_owner( (obj_data*) list->list[i], ch, NULL );
+      list->list[i]->To( ch );
+      consolidate( (obj_data*) list->list[i] );
+      }
+
+    delete list;
+    }
+  
+  if( automatic && !is_empty( corpse->contents ) )
+    send( ch, "Everything left in the corpse falls to the ground.\n\r" );
+
+  drop_contents( corpse ); 
+  corpse->Extract( 1 );
+}
+
+
+/* After a kill, for players who have set the option Autoskin.  Says nothing
+   when the creature has no skin worth taking. */
+void auto_skin( char_data* ch, obj_data* corpse, species_data* species )
+{
+  obj_data* obj;
+
+  if( ch == NULL || !ch->Is_Valid( ) || ch->pcdata == NULL
+    || species == NULL || corpse == NULL || ch->array == NULL
+    || ch->position <= POS_SLEEPING
+    || !is_set( ch->pcdata->pfile->flags, PLR_AUTO_SKIN ) )
+    return;
+
+  /* a corpse just like one already lying there was merged into it */
+  if( !corpse->Is_Valid( ) ) {
+    corpse = NULL;
+    for( int i = 0; i < *ch->array && corpse == NULL; i++ )
+      if( ( obj = object( ch->array->list[i] ) ) != NULL
+        && obj->Is_Valid( ) && obj->value[1] == species->vnum
+        && obj->pIndexData->item_type == ITEM_CORPSE
+        && obj->pIndexData->vnum != OBJ_CORPSE_PC )
+        corpse = obj;
+    }
+
+  /* not when shot from another room, nor for what leaves no corpse */
+  if( corpse == NULL || corpse->array != ch->array
+    || corpse->pIndexData->item_type != ITEM_CORPSE )
+    return;
+
+  skin_corpse( ch, corpse, species, TRUE );
+}
+
+
 void do_skin( char_data* ch, char* argument )
 {
-  mprog_data*         mprog;
   obj_data*          corpse;
   thing_data*         thing;
-  thing_array*         list;
   species_data*     species;
-  char_data*            rch;
 
   if( is_confused_pet( ch ) )
     return;
@@ -47,46 +130,7 @@ void do_skin( char_data* ch, char* argument )
     return;
     }
 
-  for( mprog = species->mprog; mprog != NULL; mprog = mprog->next )
-    if( mprog->trigger == MPROG_TRIGGER_SKIN ) {
-      var_obj  = corpse;
-      var_ch   = ch;    
-      var_room = ch->in_room;
-      execute( mprog ); 
-      return;
-      }
-
-  list = get_skin_list( species );
-
-  if( list == (thing_array*) -1 ) {
-    send( ch, "You cannot skin %s.\n\r", corpse );
-    return;
-    }
-
-  if( list == NULL ) {
-    fsend( ch, "You skin %s, but it is too mangled to be of any use.",
-      corpse );
-    fsend( *ch->array,
-      "%s skins %s but is unable to extract anything of value.",
-      ch, corpse );
-    }
-  else {
-    fsend( ch, "You skin %s producing %s.\n\r", corpse, list );
-    for( int i = 0; i < *ch->array; i++ )  
-      if( ( rch = character( ch->array->list[i] ) ) != NULL
-         && rch != ch && ch->Seen( rch ) )
-         fsend( rch, "%s skins %s producing %s.\n\r", ch, corpse, list );
-    for( int i = 0; i < *list; i++ ) {
-      set_owner( (obj_data*) list->list[i], ch, NULL );
-      list->list[i]->To( ch );
-      consolidate( (obj_data*) list->list[i] );
-      }
-
-    delete list;
-    }
-  
-  drop_contents( corpse ); 
-  corpse->Extract( 1 );
+  skin_corpse( ch, corpse, species, FALSE );
 }
 
 
@@ -220,6 +264,23 @@ void do_scan( char_data* ch, char* argument )
  */
 
 
+void become_pet( char_data* ch, char_data* victim )
+{
+  if( ch->leader == victim )
+    stop_follower( ch );
+
+  set_bit( &victim->status, STAT_PET );
+  set_bit( &victim->status, STAT_TAMED );
+
+  remove_bit( &victim->status, STAT_AGGR_ALL );
+  remove_bit( &victim->status, STAT_AGGR_GOOD );
+  remove_bit( &victim->status, STAT_AGGR_EVIL );
+
+  unregister_reset( victim );
+  add_follower( victim, ch );
+}
+
+
 bool spell_tame( char_data* ch, char_data* victim, void*, int level, int,
   int )
 {
@@ -249,18 +310,41 @@ bool spell_tame( char_data* ch, char_data* victim, void*, int level, int,
   if( is_set( &victim->species->act_flags, ACT_MOUNT ) && has_mount( ch ) )
     return TRUE;
 
-  if( ch->leader == victim )
-    stop_follower( ch );
+  become_pet( ch, victim );
 
-  set_bit( &victim->status, STAT_PET );
-  set_bit( &victim->status, STAT_TAMED );
+  return TRUE;
+}
 
-  remove_bit( &victim->status, STAT_AGGR_ALL );
-  remove_bit( &victim->status, STAT_AGGR_GOOD );
-  remove_bit( &victim->status, STAT_AGGR_EVIL );
 
-  unregister_reset( victim );
-  add_follower( victim, ch );
+/* The script function "tame": no spell, no chance of failure and no limit on
+   levels.  Only the kind of creature matters. */
+bool tame_at_once( char_data* ch, char_data* victim )
+{
+  if( victim == ch || victim->species == NULL ) {
+    send( ch, "That would hardly be polite.\n\r" );
+    return FALSE;
+    }
+
+  if( is_set( &victim->status, STAT_PET ) ) {
+    send( ch, victim->leader == ch ? "%s is already yours.\n\r"
+      : "%s already belongs to someone.\n\r", victim );
+    return FALSE;
+    }
+
+  if( !is_set( &victim->species->act_flags, ACT_CAN_TAME ) ) {
+    send( ch, "%s is not a creature that can be tamed.\n\r", victim );
+    return FALSE;
+    }
+
+  if( is_set( &victim->species->act_flags, ACT_MOUNT ) && has_mount( ch ) )
+    return FALSE;
+
+  stop_fight( victim );
+
+  if( victim->leader != NULL )
+    stop_follower( victim );
+
+  become_pet( ch, victim );
 
   return TRUE;
 }

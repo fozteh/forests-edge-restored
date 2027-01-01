@@ -12252,6 +12252,7 @@
 @catalk@n        : Toggles auction talk channel on or off.
 @cautoassist@n   : Automatically assist your group members in battle.
 @cautoexit@n     : Display the open exits in a room automatically.
+@cautoskin@n     : Skins what you kill, if it has a skin worth taking.
 @cbrief@n        : Disables the showing of room descriptions.
 @cchat@n         : Turn on or off the chat channel.
 @cchant@n        : Turns the chant channel on or off.
@@ -16411,6 +16412,8 @@
 produce an item when it is skinned.  It is, however, useful on creatures
 with fur, such as rabbits, foxes, and deer, as their skins are often quite
 valuable to shopkeepers in town.
+
+Type @coption autoskin@n to skin everything you kill automatically.
 
 @CRELATED HELPFILES@n
 

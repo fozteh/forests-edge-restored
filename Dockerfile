@@ -33,6 +33,7 @@ COPY docker/start-game.sh /opt/forests-edge/start-game.sh
 COPY docker/healthcheck.sh /opt/forests-edge/healthcheck.sh
 COPY docker/immortal.sh /usr/local/bin/immortal
 COPY docker/backup.py /usr/local/bin/backup
+COPY docker/give-item.sh /usr/local/bin/give-item
 COPY docker/set-password.sh /usr/local/bin/set-password
 
 # Inside the container the game must accept outside connections. Who can reach

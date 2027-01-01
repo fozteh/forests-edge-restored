@@ -109,6 +109,7 @@ const cfunc_type cfunc_list [] =
   { "is_name",         &code_is_name,       in, { st, st, nn, nn } },
   { "is_objtype",      &code_is_objtype,    in, { st, ob, nn, nn } },
   { "is_open",         &code_is_open,       in, { rm, di, nn, nn } },
+  { "is_immortal",     &code_is_immortal,   in, { ch, nn, nn, nn } },
   { "is_player",       &code_is_player,     in, { ch, nn, nn, nn } },
   { "is_resting",      &code_is_resting,    in, { ch, nn, nn, nn } },
   { "is_searching",    &code_is_searching,  in, { ch, nn, nn, nn } },
@@ -160,6 +161,7 @@ const cfunc_type cfunc_list [] =
   { "show_room",       &code_show_room,     nn, { ch, rm, st, nn } }, 
   { "size",            &code_size,          in, { ch, nn, nn, nn } }, 
   { "summon",          &code_summon,        nn, { ch, ch, nn, nn } },
+  { "tame",            &code_tame,          in, { ch, ch, nn, nn } },
   { "tell",            &code_tell,          nn, { ch, ch, st, nn } },
   { "transfer",        &code_transfer,      nn, { ch, rm, nn, nn } },
   { "transfer_all",    &code_transfer_all,  nn, { rm, rm, nn, nn } },
@@ -237,6 +239,31 @@ void* code_is_fighting( void** argument )
 
 /*  return (void*) ( ch->position == POS_FIGHTING ); */
   return (void*) ( ch->fighting != NULL );
+}
+
+
+void* code_is_immortal( void** argument )
+{
+  char_data*  ch  = (char_data*) argument[0];
+
+  return (void*)(long)( ch != NULL && ch->species == NULL
+    && is_immortal( ch ) );
+}
+
+
+bool tame_at_once( char_data*, char_data* );
+
+
+/* Make a creature the character's pet.  Gives 1 if it worked. */
+void* code_tame( void** argument )
+{
+  char_data*      ch  = (char_data*) argument[0];
+  char_data*  victim  = (char_data*) argument[1];
+
+  if( ch == NULL || victim == NULL || ch->array != victim->array )
+    return (void*) 0;
+
+  return (void*)(long) tame_at_once( ch, victim );
 }
 
 
