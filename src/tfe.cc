@@ -121,7 +121,7 @@ int main( int argc, char **argv )
   startup_time = stop_clock( start ).tv_sec;
   gettimeofday( &last_time, NULL );
 
-  echo( "TRE done booting\n\r" );
+  echo( "The Forest's Edge is ready\n\r" );
   bug( -1, "** Started **" );
 
   restart_links( );

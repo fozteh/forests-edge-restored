@@ -160,7 +160,7 @@
 0 0 3 Acnt_Cancel~
 .
 Confirmation not received.  Cancelling account request.  Please reenter
-the information if you wish to start an account with TRE.
+the information if you wish to start an account here.
 
 [ Press return for main menu ]
 ~
@@ -3506,7 +3506,7 @@
 .~
 
 0 0 20 configure~
-.To configure your TRE environment for optimum playability, use the
+.To configure your environment for optimum playability, use the
 various option systems: 
  
 @I @cMessage@n :: a list of various messages you will get for different
@@ -4829,9 +4829,7 @@
 @CRELATED HELPFILES@n
 
 @eBan@n - Another related punishment goody
-@eFelons@n - For a list of our repeat offenders.
 @eCrimes@n - This list hasn't been updated since TFE, but it might be useful
-@eMultiplayers@n - These guys look bad, but they're really not.
 ~
 
 .~
@@ -5350,7 +5348,7 @@
 @GOptional Advice on Role Playing an Elf@n
 
 Elves refer to themselves not as elves, but as llewyrr; elf being a term
-humans devised.  All elves on ForestsEdge originated from the Vaasa,
+humans devised.  All elves of The Forest's Edge originated from the Vaasa,
 whether that means they were born there, their parent were, or at the
 most their grandparents were.  The elves of the Vaasa share a very strong
 sense of cohesiveness, primarily due to their status as an elder race in
@@ -6055,7 +6053,6 @@
 @eBan@n - Another nice command for bad little mortals who go psycho
 @eCrimes@n - A file that is apparently from the TFE days, but it might prove
 useful here.
-@eFelons@n - See who is on the TRE bad list
 ~
 
 .~
@@ -7445,7 +7442,7 @@
 .~
 
 0 0 10 Humans~
-.@GAverage Statistics for Humans@n (on ForestsEdge)
+.@GAverage Statistics for Humans@n (on The Forest's Edge)
 
 Humans are the benchmark by which all other races are measured so that
 we, the players, might have a means of comprehending the fantasy cultures
@@ -7667,7 +7664,7 @@
 @bPkills@n      : The number of people you have pkilled
 @bHeight@n      : Your character's height (Under Construction)
 @bWeight@n      : Your character's weight
-@bTime Played@n : Amount of time your character has been logged onto TRE
+@bTime Played@n : Amount of time your character has been logged on
 @bAppearance@n  : Your in-character appearance, approved before level 6
 @bKeywords@n    : Your keywords, approved before level 6
  
@@ -9317,7 +9314,7 @@
   many complex puzzles to solve and assigned quests to perform
   extensive religions granting special abils to adherents of the gods
 
-Like what you see?...wait 'til ya get inside... WELCOME TO AFF.MUD!
+Like what you see?...wait 'til ya get inside... WELCOME TO THE FOREST'S EDGE!
 
 [Enter a return to go back to options page]
 ~
@@ -10818,11 +10815,7 @@
 @bMultiplayers may reasonably expect themselves to be purged.
 ~
 
-.@CIMMORTAL NOTES@n
-
-Please see @ehelp multiplayers@n before getting too harsh with anyone.  A few
-shared connections are known and have been approved for use.
-~
+.~
 
 16 0 16 Mwhere~
 .@CSYNTAX@n
@@ -11289,7 +11282,7 @@
 @I Information @I@I In-Game Information - NO STATS @I@IRead/Write
 @I Wanted @I@I@I@I In-game "classifieds" - NO STATS @I Read/Write
 @I Stories @I@I@I@I@I@I  In-character stories @I@I@I@I Read/Write
-@I Ideas  @I@I@I@I@I@I Ideas to make TRE better @I@I@I Read/Write
+@I Ideas  @I@I@I@I@I@I Ideas for a better game @I@I@I Read/Write
 @I Bugs @I@I@I@I@I@I@I Report in-game bugs here @I@I@I Read/Write
 @I Fixed @I@I@I@I@IShows which bugs have been fixed  @IRead-Only
 @I Announcements @I Things that players should know @I Read-Only
@@ -13505,7 +13498,7 @@
 Connection is Slow
 ---------- -- ----
 This is probably due to the network.  To find out where precisely type
-traceroute forestsedge.com from within whatever OS you are using.  If
+traceroute and this server's address from within whatever OS you are using.  If
 local to you then a remedy is to switch providers.  If not local to you
 there isn't much that can be done except wait it out.
 
@@ -15681,7 +15674,7 @@
 
 @CRELATED HELPFILES@n
 
-@eReligion@n (Under Construction) - Learn about the religion system of TRE
+@eReligion@n (Under Construction) - Learn about the religion system
 @eDeities@n - Learn which deities you may sacrifice to
 @e<Deity name>@n - Learn more about a specific deity
 ~
@@ -15759,7 +15752,7 @@
 
 @CRELATED HELPFILES@n
 
-@eChannels@n - Learn about the various channels available on TRE
+@eChannels@n - Learn about the various channels available
 @eGsp_points@n - Learn more about gossip points
 @eRoleplaying@n - Tips on conducting yourself in an "in-character" manner
 ~
@@ -16581,7 +16574,7 @@
 0 0 14 Socials~
 .@CSYNTAX@n
 
-@csocial@n        : lists the default socials on TRE
+@csocial@n        : lists the default socials
 @csocial <race>@n : see socials that are used for a specific race
 
 @CDESCRIPTION@n
@@ -16811,7 +16804,7 @@
 ------- -------
 
 This is a list of questions and answers to some of the most common
-problems players experience when they first start playing at The River's
+problems players experience when they first start playing at The Forest's
 Edge.  This file assumes you have already read @ehelp newbie@n -- if you
 haven't, I suggest you read that first.  It has a list of many useful
 helpfiles to aid you on your way to understanding the game.

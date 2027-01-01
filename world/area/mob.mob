@@ -31728,7 +31728,7 @@ I have explored this area for several years now - I might be able to give
 ~
 E
 ch~
-Hello $n - Welcome to The River's Edge.
+Hello $n - Welcome to The Forest's Edge.
 ~
 E
 intro~
@@ -79238,7 +79238,7 @@ The troll looks up at you, and pauses as if to think.
 ~
 E
 ch~
-Hello, $n - Welcome to The River's Edge.
+Hello, $n - Welcome to The Forest's Edge.
 ~
 E
 advice~
@@ -169098,11 +169098,11 @@ if( !is_player( Ch ) )
 ~
 E
 gret~
-Hello $n, and welcome to aff.MUD.
+Hello $n, and welcome to The Forest's Edge.
 ~
 E
 gret2~
-This MUD is a Forest's Edge derivative, and as such, mimics it quite well.
+This is a restored version of the original, and mimics it quite well.
 There are bugs however, please post these on the @Gbugs board@n.
 ~
 E

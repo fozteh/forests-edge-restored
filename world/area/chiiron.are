@@ -317,27 +317,6 @@ $n attempts to eat the fountain...  $n's face quivers with pain.
 ~
 !
 0 0 0
-A
-~
-~
-obj = obj_in_room( 3451, room );
-if( obj ) {
-  if( obj_value( obj, 0 ) < 0 ) {
-    send_to_room( #poof, room );
-    junk_obj( obj );
-    obj_to_room( oload( 3451 ), room );
-    }
-  }
-~
-E
-poof~
-Dark clouds suddenly gather overhead.  A @bblue-white bolt of lightning@n
-streaks down and strikes the Imm pillow lying on the road, which explodes
-in a small puff of smoke.  Moments later, several @Ggreen@n, @Mmagenta@n, and @Ccyan@n
-bands of energy appear on the ground and coaless into a new pillow.
-~
-!
-4 1000 0
 1 17 1509949540 -2 0
 460 9 1509949540 3 0
 747 9 1509949540 3 0
